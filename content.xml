@@ -1,0 +1,1967 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20261217175611O677UB</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20261217175611QJ36EF</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.6</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Taller de Photoshop | Edición de escenas, fotomontaje y retoque de retratos</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Asignatura · Diseño Gráfico Modalidad · Individual Duración · 3 horas Calificación · 20 puntos</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Dayana Torres y Daniel Chango </value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.6</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1797541852560</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScore</key>
+    <value>5</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScoreEveryActivity</key>
+    <value>false</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>0767ea37-0cee-414d-8569-d34ea7f8a562</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Portada</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Portada</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Portada</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>0767ea37-0cee-414d-8569-d34ea7f8a562</odePageId>
+      <odeBlockId>block-mxs22ct4-w51e9e977</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>0767ea37-0cee-414d-8569-d34ea7f8a562</odePageId>
+          <odeBlockId>block-mxs22ct4-w51e9e977</odeBlockId>
+          <odeIdeviceId>idevice-1797541949269-t38wj6bcc</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><br /></p>
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap');
+
+    :root {
+      --bg-dark: #090d16;
+      --bg-card: #101726;
+      --accent-cyan: #22d3ee;
+      --accent-blue: #3b82f6;
+      --accent-indigo: #6366f1;
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --text-subtle: #64748b;
+      --border-subtle: rgba(148, 163, 184, 0.16);
+      --border-accent: rgba(34, 211, 238, 0.35);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: #1e293b;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--text-main);
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      min-height: 100vh;
+      padding: 32px 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Hoja tamaño A4 / Carta para visualización e impresión */
+    .cover-page {
+      position: relative;
+      width: 100%;
+      max-width: 820px;
+      min-height: 1080px;
+      background:
+        radial-gradient(circle at 88% 12%, rgba(34, 211, 238, 0.14), transparent 36%),
+        radial-gradient(circle at 12% 88%, rgba(99, 102, 241, 0.16), transparent 40%),
+        linear-gradient(160deg, #0b1120 0%, #090d16 55%, #0c1324 100%);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+      padding: 52px 58px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow: hidden;
+      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.55);
+    }
+
+    /* Cuadrícula sutil tipo lienzo de edición */
+    .cover-page::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(to right, rgba(148, 163, 184, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(148, 163, 184, 0.04) 1px, transparent 1px);
+      background-size: 32px 32px;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .cover-content {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      justify-content: space-between;
+      gap: 36px;
+    }
+
+    /* Encabezado institucional */
+    .institution-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 24px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .emblem-box {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .emblem-badge {
+      width: 54px;
+      height: 54px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, rgba(34, 211, 238, 0.18), rgba(59, 130, 246, 0.22));
+      border: 1px solid var(--border-accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      font-size: 1.15rem;
+      color: var(--accent-cyan);
+      letter-spacing: 0.04em;
+      flex-shrink: 0;
+    }
+
+    .university-name {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-main);
+      line-height: 1.3;
+    }
+
+    .faculty-name {
+      font-size: 0.84rem;
+      font-weight: 500;
+      color: var(--accent-cyan);
+      margin-top: 3px;
+      letter-spacing: 0.02em;
+    }
+
+    .career-name {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .doc-tag {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 0.72rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--text-muted);
+      background: rgba(15, 23, 42, 0.8);
+      border: 1px solid var(--border-subtle);
+      padding: 6px 12px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    /* Bloque principal del título */
+    .hero-block {
+      margin-top: 12px;
+    }
+
+    .kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--accent-cyan);
+      margin-bottom: 14px;
+    }
+
+    .kicker::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent-cyan);
+      box-shadow: 0 0 12px var(--accent-cyan);
+    }
+
+    .main-title {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 3.1rem;
+      font-weight: 700;
+      line-height: 1.08;
+      letter-spacing: -0.025em;
+      color: var(--text-main);
+      margin-bottom: 16px;
+    }
+
+    .subtitle {
+      font-size: 1.2rem;
+      font-weight: 400;
+      line-height: 1.5;
+      color: #cbd5e1;
+      max-width: 92%;
+      padding-left: 18px;
+      border-left: 3px solid var(--accent-cyan);
+    }
+
+    /* Tarjetas de metadatos */
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+    }
+
+    .meta-card {
+      background: rgba(16, 23, 38, 0.82);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 16px 18px;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .meta-card:hover {
+      border-color: var(--border-accent);
+      transform: translateY(-2px);
+    }
+
+    .meta-label {
+      font-size: 0.72rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-subtle);
+      margin-bottom: 6px;
+    }
+
+    .meta-value {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 0.98rem;
+      font-weight: 600;
+      color: var(--text-main);
+      line-height: 1.3;
+    }
+
+    .meta-value.highlight {
+      color: var(--accent-cyan);
+    }
+
+    /* Objetivo del taller */
+    .objective-box {
+      background: linear-gradient(135deg, rgba(16, 23, 38, 0.92), rgba(15, 28, 48, 0.85));
+      border: 1px solid var(--border-accent);
+      border-radius: 14px;
+      padding: 24px 28px;
+    }
+
+    .objective-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 10px;
+    }
+
+    .objective-title {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--accent-cyan);
+    }
+
+    .objective-text {
+      font-size: 0.98rem;
+      line-height: 1.68;
+      color: #e2e8f0;
+    }
+
+    /* Pie de portada: autores */
+    .cover-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 24px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .authors-block {
+      flex: 1;
+    }
+
+    .authors-label {
+      font-size: 0.72rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--text-subtle);
+      margin-bottom: 12px;
+    }
+
+    .authors-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px 32px;
+    }
+
+    .author-item {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      min-width: 200px;
+    }
+
+    .author-name {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.02rem;
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    .author-line {
+      height: 1px;
+      width: 190px;
+      background: rgba(148, 163, 184, 0.35);
+      margin-top: 4px;
+    }
+
+    .location-meta {
+      text-align: right;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    /* Estilos para impresión */
+    @media print {
+      body {
+        background: #ffffff;
+        padding: 0;
+      }
+
+      .cover-page {
+        max-width: 100%;
+        min-height: 100vh;
+        border: none;
+        border-radius: 0;
+        box-shadow: none;
+        padding: 40px 48px;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+    }
+
+    @media (max-width: 720px) {
+      .cover-page {
+        padding: 32px 24px;
+        min-height: auto;
+      }
+
+      .institution-header,
+      .cover-footer {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .location-meta {
+        text-align: left;
+      }
+
+      .main-title {
+        font-size: 2.2rem;
+      }
+
+      .meta-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+  </style>
+<main class="cover-page">
+<div class="cover-content"><!-- Encabezado institucional --><header class="institution-header">
+<div class="emblem-box">
+<div class="emblem-badge" aria-hidden="true">UCE</div>
+<div>
+<div class="university-name">Universidad Central del Ecuador</div>
+<div class="faculty-name">Facultad de Filosofía, Letras y Ciencias de la Educación</div>
+<div class="career-name">Carrera de Pedagogía de las Ciencias Experimentales Informática</div>
+</div>
+</div>
+<span class="doc-tag">Informe de Taller</span></header><!-- Título principal -->
+<section class="hero-block">
+<div class="kicker">Práctica Aplicada</div>
+<h1 class="main-title">Taller de Photoshop</h1>
+<p class="subtitle">Edición de escenas, fotomontaje y retoque de retratos</p>
+</section>
+<!-- Metadatos del taller -->
+<section class="meta-grid" aria-label="Información del taller">
+<div class="meta-card">
+<div class="meta-label">Asignatura</div>
+<div class="meta-value">Diseño Gráfico</div>
+</div>
+<div class="meta-card">
+<div class="meta-label">Modalidad</div>
+<div class="meta-value">Individual</div>
+</div>
+<div class="meta-card">
+<div class="meta-label">Duración</div>
+<div class="meta-value">3 horas</div>
+</div>
+<div class="meta-card">
+<div class="meta-label">Calificación</div>
+<div class="meta-value highlight">20 puntos</div>
+</div>
+</section>
+<!-- Objetivo -->
+<section class="objective-box" aria-labelledby="obj-heading">
+<div class="objective-header">
+<h2 id="obj-heading" class="objective-title">Objetivo</h2>
+</div>
+<p class="objective-text">Eliminar, mover y duplicar elementos de una fotografía, reconstruir el fondo e integrar fotografías propias en un montaje y en un ejercicio de retoque facial.</p>
+</section>
+<!-- Autores y pie de página --><footer class="cover-footer">
+<div class="authors-block">
+<div class="authors-label">Elaborado por</div>
+<div class="authors-list">
+<div class="author-item"><span class="author-name">Daniel Chango</span> <span class="author-line"></span></div>
+<div class="author-item"><span class="author-name">Dayana Torres</span> <span class="author-line"></span></div>
+</div>
+</div>
+<div class="location-meta">
+<div>Quito — Ecuador</div>
+<div>2026</div>
+</div>
+</footer></div>
+</main>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797541949269-t38wj6bcc","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><br /></p>\n<style>\n    @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap');\n\n    :root {\n      --bg-dark: #090d16;\n      --bg-card: #101726;\n      --accent-cyan: #22d3ee;\n      --accent-blue: #3b82f6;\n      --accent-indigo: #6366f1;\n      --text-main: #f8fafc;\n      --text-muted: #94a3b8;\n      --text-subtle: #64748b;\n      --border-subtle: rgba(148, 163, 184, 0.16);\n      --border-accent: rgba(34, 211, 238, 0.35);\n    }\n\n    * {\n      box-sizing: border-box;\n      margin: 0;\n      padding: 0;\n    }\n\n    body {\n      background-color: #1e293b;\n      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;\n      color: var(--text-main);\n      display: flex;\n      justify-content: center;\n      align-items: flex-start;\n      min-height: 100vh;\n      padding: 32px 16px;\n      -webkit-font-smoothing: antialiased;\n    }\n\n    /* Hoja tamaño A4 / Carta para visualización e impresión */\n    .cover-page {\n      position: relative;\n      width: 100%;\n      max-width: 820px;\n      min-height: 1080px;\n      background:\n        radial-gradient(circle at 88% 12%, rgba(34, 211, 238, 0.14), transparent 36%),\n        radial-gradient(circle at 12% 88%, rgba(99, 102, 241, 0.16), transparent 40%),\n        linear-gradient(160deg, #0b1120 0%, #090d16 55%, #0c1324 100%);\n      border: 1px solid var(--border-subtle);\n      border-radius: 16px;\n      padding: 52px 58px;\n      display: flex;\n      flex-direction: column;\n      justify-content: space-between;\n      overflow: hidden;\n      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.55);\n    }\n\n    /* Cuadrícula sutil tipo lienzo de edición */\n    .cover-page::before {\n      content: \"\";\n      position: absolute;\n      inset: 0;\n      background-image:\n        linear-gradient(to right, rgba(148, 163, 184, 0.04) 1px, transparent 1px),\n        linear-gradient(to bottom, rgba(148, 163, 184, 0.04) 1px, transparent 1px);\n      background-size: 32px 32px;\n      pointer-events: none;\n      z-index: 0;\n    }\n\n    .cover-content {\n      position: relative;\n      z-index: 1;\n      display: flex;\n      flex-direction: column;\n      flex: 1;\n      justify-content: space-between;\n      gap: 36px;\n    }\n\n    /* Encabezado institucional */\n    .institution-header {\n      display: flex;\n      align-items: flex-start;\n      justify-content: space-between;\n      gap: 24px;\n      padding-bottom: 24px;\n      border-bottom: 1px solid var(--border-subtle);\n    }\n\n    .emblem-box {\n      display: flex;\n      align-items: center;\n      gap: 16px;\n    }\n\n    .emblem-badge {\n      width: 54px;\n      height: 54px;\n      border-radius: 14px;\n      background: linear-gradient(135deg, rgba(34, 211, 238, 0.18), rgba(59, 130, 246, 0.22));\n      border: 1px solid var(--border-accent);\n      display: flex;\n      align-items: center;\n      justify-content: center;\n      font-family: 'Space Grotesk', sans-serif;\n      font-weight: 700;\n      font-size: 1.15rem;\n      color: var(--accent-cyan);\n      letter-spacing: 0.04em;\n      flex-shrink: 0;\n    }\n\n    .university-name {\n      font-family: 'Space Grotesk', sans-serif;\n      font-size: 1rem;\n      font-weight: 700;\n      letter-spacing: 0.08em;\n      text-transform: uppercase;\n      color: var(--text-main);\n      line-height: 1.3;\n    }\n\n    .faculty-name {\n      font-size: 0.84rem;\n      font-weight: 500;\n      color: var(--accent-cyan);\n      margin-top: 3px;\n      letter-spacing: 0.02em;\n    }\n\n    .career-name {\n      font-size: 0.8rem;\n      color: var(--text-muted);\n      margin-top: 2px;\n    }\n\n    .doc-tag {\n      font-family: 'Space Grotesk', sans-serif;\n      font-size: 0.72rem;\n      font-weight: 600;\n      text-transform: uppercase;\n      letter-spacing: 0.1em;\n      color: var(--text-muted);\n      background: rgba(15, 23, 42, 0.8);\n      border: 1px solid var(--border-subtle);\n      padding: 6px 12px;\n      border-radius: 999px;\n      white-space: nowrap;\n    }\n\n    /* Bloque principal del título */\n    .hero-block {\n      margin-top: 12px;\n    }\n\n    .kicker {\n      display: inline-flex;\n      align-items: center;\n      gap: 8px;\n      font-family: 'Space Grotesk', sans-serif;\n      font-size: 0.78rem;\n      font-weight: 600;\n      text-transform: uppercase;\n      letter-spacing: 0.14em;\n      color: var(--accent-cyan);\n      margin-bottom: 14px;\n    }\n\n    .kicker::before {\n      content: \"\";\n      width: 8px;\n      height: 8px;\n      border-radius: 50%;\n      background: var(--accent-cyan);\n      box-shadow: 0 0 12px var(--accent-cyan);\n    }\n\n    .main-title {\n      font-family: 'Space Grotesk', sans-serif;\n      font-size: 3.1rem;\n      font-weight: 700;\n      line-height: 1.08;\n      letter-spacing: -0.025em;\n      color: var(--text-main);\n      margin-bottom: 16px;\n    }\n\n    .subtitle {\n      font-size: 1.2rem;\n      font-weight: 400;\n      line-height: 1.5;\n      color: #cbd5e1;\n      max-width: 92%;\n      padding-left: 18px;\n      border-left: 3px solid var(--accent-cyan);\n    }\n\n    /* Tarjetas de metadatos */\n    .meta-grid {\n      display: grid;\n      grid-template-columns: repeat(4, 1fr);\n      gap: 14px;\n    }\n\n    .meta-card {\n      background: rgba(16, 23, 38, 0.82);\n      border: 1px solid var(--border-subtle);\n      border-radius: 12px;\n      padding: 16px 18px;\n      transition: border-color 0.2s ease, transform 0.2s ease;\n    }\n\n    .meta-card:hover {\n      border-color: var(--border-accent);\n      transform: translateY(-2px);\n    }\n\n    .meta-label {\n      font-size: 0.72rem;\n      font-weight: 600;\n      text-transform: uppercase;\n      letter-spacing: 0.08em;\n      color: var(--text-subtle);\n      margin-bottom: 6px;\n    }\n\n    .meta-value {\n      font-family: 'Space Grotesk', sans-serif;\n      font-size: 0.98rem;\n      font-weight: 600;\n      color: var(--text-main);\n      line-height: 1.3;\n    }\n\n    .meta-value.highlight {\n      color: var(--accent-cyan);\n    }\n\n    /* Objetivo del taller */\n    .objective-box {\n      background: linear-gradient(135deg, rgba(16, 23, 38, 0.92), rgba(15, 28, 48, 0.85));\n      border: 1px solid var(--border-accent);\n      border-radius: 14px;\n      padding: 24px 28px;\n    }\n\n    .objective-header {\n      display: flex;\n      align-items: center;\n      justify-content: space-between;\n      margin-bottom: 10px;\n    }\n\n    .objective-title {\n      font-family: 'Space Grotesk', sans-serif;\n      font-size: 0.85rem;\n      font-weight: 700;\n      text-transform: uppercase;\n      letter-spacing: 0.1em;\n      color: var(--accent-cyan);\n    }\n\n    .objective-text {\n      font-size: 0.98rem;\n      line-height: 1.68;\n      color: #e2e8f0;\n    }\n\n    /* Pie de portada: autores */\n    .cover-footer {\n      display: flex;\n      justify-content: space-between;\n      align-items: flex-end;\n      gap: 24px;\n      padding-top: 24px;\n      border-top: 1px solid var(--border-subtle);\n    }\n\n    .authors-block {\n      flex: 1;\n    }\n\n    .authors-label {\n      font-size: 0.72rem;\n      font-weight: 600;\n      text-transform: uppercase;\n      letter-spacing: 0.1em;\n      color: var(--text-subtle);\n      margin-bottom: 12px;\n    }\n\n    .authors-list {\n      display: flex;\n      flex-wrap: wrap;\n      gap: 16px 32px;\n    }\n\n    .author-item {\n      display: flex;\n      flex-direction: column;\n      gap: 4px;\n      min-width: 200px;\n    }\n\n    .author-name {\n      font-family: 'Space Grotesk', sans-serif;\n      font-size: 1.02rem;\n      font-weight: 600;\n      color: var(--text-main);\n    }\n\n    .author-line {\n      height: 1px;\n      width: 190px;\n      background: rgba(148, 163, 184, 0.35);\n      margin-top: 4px;\n    }\n\n    .location-meta {\n      text-align: right;\n      font-size: 0.82rem;\n      color: var(--text-muted);\n      line-height: 1.5;\n    }\n\n    /* Estilos para impresión */\n    @media print {\n      body {\n        background: #ffffff;\n        padding: 0;\n      }\n\n      .cover-page {\n        max-width: 100%;\n        min-height: 100vh;\n        border: none;\n        border-radius: 0;\n        box-shadow: none;\n        padding: 40px 48px;\n        -webkit-print-color-adjust: exact;\n        print-color-adjust: exact;\n      }\n    }\n\n    @media (max-width: 720px) {\n      .cover-page {\n        padding: 32px 24px;\n        min-height: auto;\n      }\n\n      .institution-header,\n      .cover-footer {\n        flex-direction: column;\n        align-items: flex-start;\n      }\n\n      .location-meta {\n        text-align: left;\n      }\n\n      .main-title {\n        font-size: 2.2rem;\n      }\n\n      .meta-grid {\n        grid-template-columns: repeat(2, 1fr);\n      }\n    }\n  </style>\n<main class=\"cover-page\">\n<div class=\"cover-content\"><!-- Encabezado institucional --><header class=\"institution-header\">\n<div class=\"emblem-box\">\n<div class=\"emblem-badge\" aria-hidden=\"true\">UCE</div>\n<div>\n<div class=\"university-name\">Universidad Central del Ecuador</div>\n<div class=\"faculty-name\">Facultad de Filosofía, Letras y Ciencias de la Educación</div>\n<div class=\"career-name\">Carrera de Pedagogía de las Ciencias Experimentales Informática</div>\n</div>\n</div>\n<span class=\"doc-tag\">Informe de Taller</span></header><!-- Título principal -->\n<section class=\"hero-block\">\n<div class=\"kicker\">Práctica Aplicada</div>\n<h1 class=\"main-title\">Taller de Photoshop</h1>\n<p class=\"subtitle\">Edición de escenas, fotomontaje y retoque de retratos</p>\n</section>\n<!-- Metadatos del taller -->\n<section class=\"meta-grid\" aria-label=\"Información del taller\">\n<div class=\"meta-card\">\n<div class=\"meta-label\">Asignatura</div>\n<div class=\"meta-value\">Diseño Gráfico</div>\n</div>\n<div class=\"meta-card\">\n<div class=\"meta-label\">Modalidad</div>\n<div class=\"meta-value\">Individual</div>\n</div>\n<div class=\"meta-card\">\n<div class=\"meta-label\">Duración</div>\n<div class=\"meta-value\">3 horas</div>\n</div>\n<div class=\"meta-card\">\n<div class=\"meta-label\">Calificación</div>\n<div class=\"meta-value highlight\">20 puntos</div>\n</div>\n</section>\n<!-- Objetivo -->\n<section class=\"objective-box\" aria-labelledby=\"obj-heading\">\n<div class=\"objective-header\">\n<h2 id=\"obj-heading\" class=\"objective-title\">Objetivo</h2>\n</div>\n<p class=\"objective-text\">Eliminar, mover y duplicar elementos de una fotografía, reconstruir el fondo e integrar fotografías propias en un montaje y en un ejercicio de retoque facial.</p>\n</section>\n<!-- Autores y pie de página --><footer class=\"cover-footer\">\n<div class=\"authors-block\">\n<div class=\"authors-label\">Elaborado por</div>\n<div class=\"authors-list\">\n<div class=\"author-item\"><span class=\"author-name\">Daniel Chango</span> <span class=\"author-line\"></span></div>\n<div class=\"author-item\"><span class=\"author-name\">Dayana Torres</span> <span class=\"author-line\"></span></div>\n</div>\n</div>\n<div class=\"location-meta\">\n<div>Quito — Ecuador</div>\n<div>2026</div>\n</div>\n</footer></div>\n</main>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxs21mqt-7oplmwkwr</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Asignación</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Asignación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Asignación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxs21mqt-7oplmwkwr</odePageId>
+      <odeBlockId>block-mxs2o6t5-n2ai51njl</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxs21mqt-7oplmwkwr</odePageId>
+          <odeBlockId>block-mxs2o6t5-n2ai51njl</odeBlockId>
+          <odeIdeviceId>idevice-1797542967926-meenabzyv</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><br /></p>
+<style>
+    /* Reset y base */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --azul-oscuro: #001d50;
+      --azul-uce: #0755a5;
+      --azul-claro: #087fbd;
+      --azul-acento: #31a9e8;
+      --fondo-pagina: #f1f3f8;
+      --texto-principal: #292d3e;
+      --texto-secundario: #5a6478;
+      --borde-suave: #e1e8f0;
+      --verde-drive: #137333;
+      --verde-drive-bg: #e6f4ea;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--fondo-pagina);
+      color: var(--texto-principal);
+      line-height: 1.7;
+    }
+
+    /* Encabezado institucional */
+    header {
+      background: linear-gradient(135deg, var(--azul-oscuro), var(--azul-uce), var(--azul-claro));
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+      position: relative;
+      box-shadow: 0 4px 20px rgba(0, 29, 80, 0.18);
+    }
+
+    .institucion-badge {
+      display: block;
+      font-size: 12px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #b7d7ff;
+      margin-bottom: 12px;
+      font-weight: bold;
+    }
+
+    header h1 {
+      font-size: 36px;
+      margin: 16px 0 10px;
+      letter-spacing: -0.5px;
+    }
+
+    header p {
+      color: #dceaff;
+      font-size: 17px;
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    .etiqueta {
+      display: inline-block;
+      background: var(--azul-acento);
+      color: #ffffff;
+      padding: 7px 18px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: bold;
+      letter-spacing: 0.8px;
+    }
+
+    /* Contenedor principal */
+    .contenedor {
+      width: 92%;
+      max-width: 1150px;
+      margin: 35px auto;
+    }
+
+    /* Tarjetas de datos generales */
+    .datos {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 15px;
+      margin-bottom: 30px;
+    }
+
+    .datos div {
+      background: white;
+      padding: 20px;
+      text-align: center;
+      border-radius: 12px;
+      box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+      border-top: 3px solid var(--azul-uce);
+    }
+
+    .datos strong {
+      display: block;
+      color: var(--azul-uce);
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      margin-bottom: 4px;
+    }
+
+    /* Bloque de objetivo */
+    .objetivo {
+      background: #e2efff;
+      border-left: 5px solid var(--azul-claro);
+      padding: 25px;
+      border-radius: 10px;
+      margin-bottom: 35px;
+    }
+
+    .objetivo h2,
+    .objetivo h3 {
+      color: #064d91;
+      margin-bottom: 10px;
+    }
+
+    /* Secciones */
+    .seccion {
+      background: white;
+      padding: 32px;
+      border-radius: 15px;
+      margin-bottom: 30px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    }
+
+    .seccion-cabecera {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      border-bottom: 2px solid #e6edf5;
+      padding-bottom: 14px;
+      margin-bottom: 18px;
+    }
+
+    .seccion h2 {
+      color: var(--azul-uce);
+      font-size: 25px;
+      margin-bottom: 0;
+    }
+
+    .seccion > h2 {
+      border-bottom: 2px solid #e6edf5;
+      padding-bottom: 12px;
+      margin-bottom: 18px;
+    }
+
+    .descripcion {
+      color: var(--texto-secundario);
+      margin-bottom: 25px;
+    }
+
+    /* Botón de alternar vista expandida */
+    .btn-toggle-all {
+      background: #eef5ff;
+      color: var(--azul-uce);
+      border: 1px solid #c6defa;
+      padding: 9px 16px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+
+    .btn-toggle-all:hover {
+      background: var(--azul-uce);
+      color: white;
+    }
+
+    /* Grid de tarjetas */
+    .tarjetas {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+    }
+
+    .tarjeta {
+      background: #f7f9fc;
+      border: 1px solid var(--borde-suave);
+      border-radius: 12px;
+      padding: 24px;
+      transition: all 0.28s ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .tarjeta:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 20px rgba(7, 85, 165, 0.12);
+      border-color: #bfd7f2;
+    }
+
+    .tarjeta-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .tarjeta h3 {
+      color: #0867ae;
+      font-size: 19px;
+      margin-bottom: 0;
+    }
+
+    .badge-carpeta {
+      background: #e6effa;
+      color: var(--azul-uce);
+      font-size: 11px;
+      font-weight: bold;
+      padding: 4px 10px;
+      border-radius: 6px;
+      white-space: nowrap;
+      border: 1px solid #cde0f7;
+    }
+
+    .tarjeta p {
+      margin-bottom: 12px;
+      color: #374151;
+      font-size: 15px;
+    }
+
+    .herramienta {
+      display: inline-block;
+      background: #dceeff;
+      color: var(--azul-uce);
+      padding: 7px 12px;
+      border-radius: 7px;
+      font-size: 13px;
+      font-weight: bold;
+      margin-top: 6px;
+    }
+
+    /* Barra de acciones de cada actividad (Paso a paso + Drive) */
+    .acciones-actividad {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 18px;
+      padding-top: 15px;
+      border-top: 1px dashed #d5dfec;
+    }
+
+    .btn-paso {
+      flex: 1 1 auto;
+      background: var(--azul-uce);
+      color: #ffffff;
+      border: none;
+      padding: 10px 14px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: bold;
+      cursor: pointer;
+      text-align: center;
+      transition: background 0.25s ease;
+    }
+
+    .btn-paso:hover {
+      background: var(--azul-oscuro);
+    }
+
+    .btn-drive {
+      flex: 1 1 auto;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      background: var(--verde-drive-bg);
+      color: var(--verde-drive);
+      border: 1px solid #b7dfc2;
+      padding: 10px 14px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: bold;
+      text-decoration: none;
+      transition: all 0.25s ease;
+    }
+
+    .btn-drive:hover {
+      background: var(--verde-drive);
+      color: #ffffff;
+      border-color: var(--verde-drive);
+    }
+
+    /* Panel inline desplegable (para modo expandir todos) */
+    .paso-inline {
+      display: none;
+      margin-top: 16px;
+      background: #ffffff;
+      border: 1px solid #cfe0f5;
+      border-left: 4px solid var(--azul-uce);
+      border-radius: 8px;
+      padding: 16px 18px;
+    }
+
+    .paso-inline.activo {
+      display: block;
+    }
+
+    .paso-inline h4 {
+      color: var(--azul-oscuro);
+      font-size: 14px;
+      margin-bottom: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+
+    .paso-inline ol {
+      padding-left: 20px;
+      font-size: 14px;
+      color: #334155;
+    }
+
+    .paso-inline li {
+      margin-bottom: 8px;
+    }
+
+    /* Sección 02: Ciudad del Cabo */
+    .bloque-imagen {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 25px;
+      margin: 20px 0 25px;
+      background: #f7f9fc;
+      padding: 24px;
+      border-radius: 12px;
+      border: 1px solid var(--borde-suave);
+    }
+
+    .bloque-imagen-texto {
+      flex: 1;
+    }
+
+    .bloque-imagen h3 {
+      color: var(--azul-uce);
+      font-size: 20px;
+      margin-bottom: 10px;
+    }
+
+    .bloque-imagen-visual {
+      width: 260px;
+      flex-shrink: 0;
+      background: linear-gradient(135deg, #0755a5, #31a9e8);
+      color: white;
+      border-radius: 10px;
+      padding: 18px;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(7, 85, 165, 0.2);
+    }
+
+    .bloque-imagen-visual strong {
+      display: block;
+      font-size: 14px;
+      margin-bottom: 4px;
+    }
+
+    .bloque-imagen-visual span {
+      font-size: 12px;
+      color: #e0f2fe;
+    }
+
+    .instrucciones {
+      padding-left: 25px;
+      margin-bottom: 20px;
+    }
+
+    .instrucciones li {
+      margin-bottom: 12px;
+    }
+
+    /* Dos columnas (Sección 03) */
+    .dos-columnas {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    /* Directorio de Entrega y Evidencias en Sección 04 */
+    .directorio-drive {
+      margin-top: 22px;
+      background: #f8fafc;
+      border: 1px solid #d8e3f0;
+      border-radius: 12px;
+      padding: 22px;
+    }
+
+    .directorio-drive h3 {
+      color: var(--azul-oscuro);
+      font-size: 18px;
+      margin-bottom: 6px;
+    }
+
+    .directorio-drive > p {
+      font-size: 14px;
+      color: var(--texto-secundario);
+      margin-bottom: 18px;
+    }
+
+    .grid-evidencias {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+    }
+
+    .card-evidencia {
+      background: #ffffff;
+      border: 1px solid #dce6f2;
+      border-radius: 10px;
+      padding: 15px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: all 0.25s ease;
+    }
+
+    .card-evidencia:hover {
+      border-color: var(--azul-claro);
+      box-shadow: 0 6px 16px rgba(8, 127, 189, 0.12);
+      transform: translateY(-2px);
+    }
+
+    .card-evidencia-num {
+      font-size: 11px;
+      font-weight: bold;
+      color: var(--azul-claro);
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+
+    .card-evidencia-titulo {
+      font-size: 15px;
+      font-weight: bold;
+      color: var(--azul-oscuro);
+      margin-bottom: 6px;
+    }
+
+    .card-evidencia-desc {
+      font-size: 12px;
+      color: var(--texto-secundario);
+      margin-bottom: 14px;
+      line-height: 1.45;
+    }
+
+    .card-evidencia-links {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .card-evidencia-links a {
+      display: block;
+      text-align: center;
+      background: #f0f6ff;
+      color: var(--azul-uce);
+      border: 1px solid #cde0f7;
+      padding: 8px 10px;
+      border-radius: 7px;
+      font-size: 12px;
+      font-weight: bold;
+      text-decoration: none;
+      transition: 0.2s;
+    }
+
+    .card-evidencia-links a:hover {
+      background: var(--azul-uce);
+      color: #ffffff;
+    }
+
+    .card-evidencia-links button {
+      background: #ffffff;
+      color: #475569;
+      border: 1px solid #cbd5e1;
+      padding: 7px 10px;
+      border-radius: 7px;
+      font-size: 12px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    .card-evidencia-links button:hover {
+      background: #f1f5f9;
+      color: var(--azul-oscuro);
+    }
+
+    /* Tabla de rúbrica */
+    .tabla-contenedor {
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0;
+    }
+
+    th {
+      background: var(--azul-uce);
+      color: white;
+      padding: 15px;
+      text-align: left;
+    }
+
+    td {
+      padding: 15px;
+      border-bottom: 1px solid var(--borde-suave);
+    }
+
+    td:last-child {
+      text-align: center;
+      font-weight: bold;
+    }
+
+    tr:hover {
+      background: #f3f8ff;
+    }
+
+    .total {
+      background: #dceeff;
+      color: #064d91;
+      font-weight: bold;
+    }
+
+    .enlace {
+      display: inline-block;
+      background: var(--azul-claro);
+      color: white;
+      padding: 11px 22px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      margin-top: 10px;
+      transition: background 0.25s;
+    }
+
+    .enlace:hover {
+      background: #064d91;
+    }
+
+    /* Archivos descargables UCE */
+    .archivos {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 15px;
+    }
+
+    .archivos a {
+      background: #f0f6ff;
+      border: 1px solid #d4e5fa;
+      padding: 15px;
+      border-radius: 8px;
+      text-decoration: none;
+      color: var(--azul-uce);
+      text-align: center;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .archivos a:hover {
+      background: var(--azul-uce);
+      color: white;
+    }
+
+    /* Modal interactivo de Paso a Paso y Evidencias */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 29, 80, 0.65);
+      backdrop-filter: blur(3px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 1000;
+    }
+
+    .modal-overlay.abierto {
+      display: flex;
+    }
+
+    .modal-caja {
+      background: #ffffff;
+      width: 100%;
+      max-width: 740px;
+      max-height: 90vh;
+      border-radius: 16px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
+      animation: modalEntrada 0.22s ease-out;
+    }
+
+    @keyframes modalEntrada {
+      from {
+        opacity: 0;
+        transform: translateY(14px) scale(0.98);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    .modal-header {
+      background: linear-gradient(135deg, var(--azul-oscuro), var(--azul-uce));
+      color: white;
+      padding: 22px 26px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 15px;
+    }
+
+    .modal-header-info span {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.16);
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 11px;
+      font-weight: bold;
+      letter-spacing: 0.6px;
+      margin-bottom: 8px;
+    }
+
+    .modal-header-info h3 {
+      font-size: 22px;
+      margin: 0;
+    }
+
+    .modal-cerrar {
+      background: rgba(255, 255, 255, 0.15);
+      border: none;
+      color: white;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      font-size: 20px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: background 0.2s;
+    }
+
+    .modal-cerrar:hover {
+      background: rgba(255, 255, 255, 0.3);
+    }
+
+    .modal-body {
+      padding: 26px;
+      overflow-y: auto;
+    }
+
+    .modal-herramientas {
+      background: #eef6ff;
+      border-left: 4px solid var(--azul-claro);
+      padding: 12px 16px;
+      border-radius: 8px;
+      margin-bottom: 20px;
+      font-size: 14px;
+      color: #064d91;
+    }
+
+    .modal-body h4 {
+      color: var(--azul-oscuro);
+      font-size: 16px;
+      margin-bottom: 12px;
+      border-bottom: 1px solid var(--borde-suave);
+      padding-bottom: 8px;
+    }
+
+    .modal-pasos {
+      padding-left: 22px;
+      margin-bottom: 22px;
+    }
+
+    .modal-pasos li {
+      margin-bottom: 12px;
+      color: #292d3e;
+      font-size: 15px;
+    }
+
+    .modal-pasos li strong {
+      color: var(--azul-uce);
+    }
+
+    .modal-evidencia-box {
+      background: #f8fafc;
+      border: 1px solid #d8e3f0;
+      border-radius: 10px;
+      padding: 16px;
+      font-size: 14px;
+      color: #334155;
+    }
+
+    .modal-footer {
+      padding: 16px 26px;
+      background: #f1f5f9;
+      border-top: 1px solid var(--borde-suave);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .modal-btn-drive {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--verde-drive);
+      color: white;
+      padding: 11px 20px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 14px;
+      transition: background 0.2s;
+    }
+
+    .modal-btn-drive:hover {
+      background: #0d5625;
+    }
+
+    .modal-btn-secundario {
+      background: white;
+      color: #334155;
+      border: 1px solid #cbd5e1;
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-weight: bold;
+      font-size: 14px;
+      cursor: pointer;
+    }
+
+    .modal-btn-secundario:hover {
+      background: #e2e8f0;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--azul-oscuro);
+      color: white;
+      text-align: center;
+      padding: 38px 15px;
+      margin-top: 45px;
+    }
+
+    footer h3 {
+      margin-bottom: 6px;
+      font-size: 20px;
+    }
+
+    footer p {
+      color: #c7d9ef;
+      font-size: 14px;
+      margin-top: 4px;
+    }
+
+    /* Responsividad */
+    @media (max-width: 960px) {
+      .grid-evidencias {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 768px) {
+      .datos {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .tarjetas,
+      .dos-columnas {
+        grid-template-columns: 1fr;
+      }
+
+      .archivos {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .bloque-imagen {
+        flex-direction: column;
+      }
+
+      .bloque-imagen-visual {
+        width: 100%;
+      }
+
+      header h1 {
+        font-size: 27px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .archivos,
+      .grid-evidencias {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+<header><span class="institucion-badge">Universidad Central del Ecuador • Facultad de Artes</span> <span class="etiqueta">TALLER PRÁCTICO</span>
+<h1>Taller de Photoshop</h1>
+<p>Edición de escenas, fotomontaje y retoque de retratos</p>
+</header><main class="contenedor"><!-- Datos generales -->
+<section class="datos">
+<div><strong>Asignatura</strong>Diseño Gráfico</div>
+<div><strong>Modalidad</strong>Individual</div>
+<div><strong>Duración</strong>3 horas</div>
+<div><strong>Calificación</strong>20 puntos</div>
+</section>
+<!-- Objetivo -->
+<section class="objetivo">
+<h2>Objetivo del taller</h2>
+<p>Eliminar, mover y duplicar elementos de una fotografía, reconstruir el fondo e integrar fotografías propias en un montaje y en un ejercicio de retoque facial.</p>
+</section>
+<!-- Sección 01 -->
+<section class="seccion">
+<div class="seccion-cabecera">
+<h2>01. Transforma las escenas</h2>
+<button type="button" class="btn-toggle-all" id="btnToggleAll" onclick="alternarTodosLosPasos()"> Expandir todos los pasos a paso </button></div>
+<p class="descripcion">Trabaja con las imágenes entregadas por el docente. Conserva la capa original y guarda cada ejercicio en formato PSD con las capas de edición identificadas. Haz clic en cada actividad para revisar el procedimiento detallado paso a paso y acceder a su carpeta de evidencias en Google Drive.</p>
+<div class="tarjetas"><!-- 1. Rebaño -->
+<article class="tarjeta">
+<div>
+<div class="tarjeta-top">
+<h3>Rebaño</h3>
+<span class="badge-carpeta">Carpeta: REBAÑO</span></div>
+<p>Retira la oveja que está separada del grupo, a la derecha. Reconstruye el espacio con el mismo verde y la textura del césped cercano. Corrige también la sombra.</p>
+<span class="herramienta">Rellenar según el contenido y Tampón de clonar</span></div>
+<div>
+<div class="acciones-actividad"><button type="button" class="btn-paso" onclick="abrirDetalleActividad('rebano')">Ver paso a paso y evidencias</button> <a class="btn-drive" href="https://drive.google.com/drive/folders/189ogfZjzFS8BrpVDJ6NHD3NfRKlQ0Uh8?usp=sharing" target="_blank" rel="noopener">Abrir Drive (PSD + Evidencias)</a></div>
+<div class="paso-inline" id="inline-rebano"></div>
+</div>
+</article>
+<!-- 2. Peces de coral -->
+<article class="tarjeta">
+<div>
+<div class="tarjeta-top">
+<h3>Peces de coral</h3>
+<span class="badge-carpeta">Carpeta: PECES</span></div>
+<p>Retira un pez pequeño que esté rodeado de agua y reconstruye el fondo. Conserva la transición de azul a verde del agua.</p>
+<span class="herramienta">Parche o Rellenar según el contenido</span></div>
+<div>
+<div class="acciones-actividad"><button type="button" class="btn-paso" onclick="abrirDetalleActividad('peces')">Ver paso a paso y evidencias</button> <a class="btn-drive" href="https://drive.google.com/drive/folders/1ERBluZSSG4rt61y26ZlC8Vh4uMzoxZvg?usp=sharing" target="_blank" rel="noopener">Abrir Drive (PSD + Evidencias)</a></div>
+<div class="paso-inline" id="inline-peces"></div>
+</div>
+</article>
+<!-- 3. Peces payaso -->
+<article class="tarjeta">
+<div>
+<div class="tarjeta-top">
+<h3>Peces payaso</h3>
+<span class="badge-carpeta">Carpeta: PAYASOS</span></div>
+<p>Añade dos peces a partir de los que ya están en la fotografía. Coloca uno más pequeño para que parezca más lejano y conserva el contorno de las aletas.</p>
+<span class="herramienta">Selección, máscara de capa y Transformación libre</span></div>
+<div>
+<div class="acciones-actividad"><button type="button" class="btn-paso" onclick="abrirDetalleActividad('payasos')">Ver paso a paso y evidencias</button> <a class="btn-drive" href="https://drive.google.com/drive/folders/1x4MtvE4sY-sXuiDN1cC3o8W7-R4PbSm3?usp=drive_link" target="_blank" rel="noopener">Abrir Drive (PSD + Evidencias)</a></div>
+<div class="paso-inline" id="inline-payasos"></div>
+</div>
+</article>
+<!-- 4. Globos aerostáticos -->
+<article class="tarjeta">
+<div>
+<div class="tarjeta-top">
+<h3>Globos aerostáticos</h3>
+<span class="badge-carpeta">Carpeta: GLOBOS</span></div>
+<p>Elimina un globo aislado, mueve otro a un espacio libre y añade una copia de un tercer globo. Revisa el cielo en las zonas modificadas.</p>
+<span class="herramienta">Rellenar según el contenido, Movimiento con detección de contenido y duplicación de capas</span></div>
+<div>
+<div class="acciones-actividad"><button type="button" class="btn-paso" onclick="abrirDetalleActividad('globos')">Ver paso a paso y evidencias</button> <a class="btn-drive" href="https://drive.google.com/drive/folders/1GBiEr7E4Gy3KYNS-jjOzpR6L8aYwNXrO?usp=sharing" target="_blank" rel="noopener">Abrir Drive (PSD + Evidencias)</a></div>
+<div class="paso-inline" id="inline-globos"></div>
+</div>
+</article>
+<!-- 5. Jirafa y Jirafa 2 -->
+<article class="tarjeta">
+<div>
+<div class="tarjeta-top">
+<h3>Jirafa y Jirafa 2</h3>
+<span class="badge-carpeta">Carpeta: JIRAFA</span></div>
+<p>En Jirafa 2, elimina la jirafa original y recupera la continuidad del pastizal. Incorpora una jirafa recortada de Jirafa y agrega una segunda copia a distinta escala.</p>
+<span class="herramienta">Rellenar según el contenido, Tampón de clonar, máscara de capa y Transformación libre</span></div>
+<div>
+<div class="acciones-actividad"><button type="button" class="btn-paso" onclick="abrirDetalleActividad('jirafa')">Ver paso a paso y evidencias</button> <a class="btn-drive" href="https://drive.google.com/drive/folders/1sdyVH5lpuiHG87qQuS0AwSikCwQ5Ob-g?usp=sharing" target="_blank" rel="noopener">Abrir Drive (PSD + Evidencias)</a></div>
+<div class="paso-inline" id="inline-jirafa"></div>
+</div>
+</article>
+<!-- 6. Grulla -->
+<article class="tarjeta">
+<div>
+<div class="tarjeta-top">
+<h3>Grulla</h3>
+<span class="badge-carpeta">Carpeta: GRULLA</span></div>
+<p>Duplica el ave y ubícala en otro tramo de la rama. Ajusta el tamaño y deja que algunas hojas cubran parcialmente la base de la copia.</p>
+<span class="herramienta">Selección, máscara de capa y Transformación libre</span></div>
+<div>
+<div class="acciones-actividad"><button type="button" class="btn-paso" onclick="abrirDetalleActividad('grulla')">Ver paso a paso y evidencias</button> <a class="btn-drive" href="https://drive.google.com/drive/folders/17IYhmEdr-XE9waR9FhQYC98P3-HnvXQU?usp=drive_link" target="_blank" rel="noopener">Abrir Drive (PSD + Evidencias)</a></div>
+<div class="paso-inline" id="inline-grulla"></div>
+</div>
+</article>
+</div>
+</section>
+<!-- Sección 02 -->
+<section class="seccion">
+<h2>02. Aparece en Ciudad del Cabo</h2>
+<div class="bloque-imagen">
+<div class="bloque-imagen-texto">
+<h3>Fotomontaje personal</h3>
+<p>Integra una fotografía propia en el paisaje, cuidando la perspectiva, iluminación, tamaño y sombras.</p>
+</div>
+<div class="bloque-imagen-visual"><strong>Carpeta: CIUDAD-DEL-CABO</strong> <span>Archivo PSD + Antes/Después + Miniatura original</span></div>
+</div>
+<ol class="instrucciones">
+<li><strong>Tómate una foto de cuerpo entero:</strong> con los pies visibles y una iluminación parecida a la del paisaje.</li>
+<li><strong>Retira a la persona original:</strong> conserva las olas, el horizonte y la textura de las rocas.</li>
+<li><strong>Incorpora tu fotografía:</strong> utiliza una máscara de capa y ubica tus pies sobre una roca.</li>
+<li><strong>Integra tu figura:</strong> ajusta el brillo, color y añade una sombra suave debajo de los pies.</li>
+</ol>
+<div class="acciones-actividad"><button type="button" class="btn-paso" onclick="abrirDetalleActividad('ciudadCabo')">Ver paso a paso detallado y evidencias</button> <a class="btn-drive" href="https://drive.google.com/drive/folders/1MZfsDlvtlWofcT0LSQuGcdlfGtsWaTWf?usp=sharing" target="_blank" rel="noopener">Abrir Drive: CIUDAD-DEL-CABO (PSD + Evidencias)</a></div>
+<div class="paso-inline" id="inline-ciudadCabo"></div>
+</section>
+<!-- Sección 03 -->
+<section class="seccion">
+<h2>03. Retoca dos retratos</h2>
+<div class="dos-columnas">
+<article class="tarjeta">
+<div>
+<div class="tarjeta-top">
+<h3>Retrato de práctica</h3>
+<span class="badge-carpeta">Carpeta: Retoca dos retratos</span></div>
+<p>Abre la fotografía en blanco y negro entregada por el docente. Corrige las manchas del rostro y cuello utilizando el Pincel corrector puntual.</p>
+<p>Utiliza el Pincel corrector para suavizar las líneas más marcadas alrededor de los ojos o en la frente. Ajusta la opacidad de la capa conservando la textura de la piel y la sonrisa.</p>
+</div>
+<div>
+<div class="acciones-actividad"><button type="button" class="btn-paso" onclick="abrirDetalleActividad('retratoPractica')">Ver paso a paso (Práctica)</button> <a class="btn-drive" href="https://drive.google.com/drive/folders/1x1mMlEF_y7UNII8H8-0Js2xG6-a-gdTV?usp=sharing" target="_blank" rel="noopener">Abrir Drive (PSD + Evidencias)</a></div>
+<div class="paso-inline" id="inline-retratoPractica"></div>
+</div>
+</article>
+<article class="tarjeta">
+<div>
+<div class="tarjeta-top">
+<h3>Retrato propio</h3>
+<span class="badge-carpeta">Carpeta: Retoca dos retratos</span></div>
+<p>Tómate una fotografía de rostro con luz suave y una expresión elegida por ti.</p>
+<p>Realiza un retoque localizado de manchas temporales, brillos o detalles que distraigan. Aplica Curvas o Niveles para mejorar la luminosidad y destacar la expresión.</p>
+<p>Compara el antes y el después al 100 % y a tamaño completo.</p>
+</div>
+<div>
+<div class="acciones-actividad"><button type="button" class="btn-paso" onclick="abrirDetalleActividad('retratoPropio')">Ver paso a paso (Propio)</button> <a class="btn-drive" href="https://drive.google.com/drive/folders/1x1mMlEF_y7UNII8H8-0Js2xG6-a-gdTV?usp=sharing" target="_blank" rel="noopener">Abrir Drive (PSD + Evidencias)</a></div>
+<div class="paso-inline" id="inline-retratoPropio"></div>
+</div>
+</article>
+</div>
+</section>
+<!-- Sección 04: Entrega y Repositorio Completo de Google Drive -->
+<section class="seccion">
+<h2>04. Prepara la entrega</h2>
+<div class="objetivo" style="margin-bottom: 20px;">
+<h3>Archivos requeridos</h3>
+<p><strong>Nueve archivos PSD editables:</strong> seis corresponden a las escenas de la primera parte, uno al fotomontaje y dos a los retratos. Las dos imágenes de jirafas se trabajan en un solo montaje.</p>
+<br />
+<p><strong>Evidencias:</strong> incluye el antes y después de cada ejercicio y el nombre de la herramienta principal utilizada. En Ciudad del Cabo incluye una miniatura de tu fotografía original. En los retratos muestra un acercamiento de la zona retocada.</p>
+</div>
+<!-- Directorio organizado en el orden exacto de las carpetas de Google Drive -->
+<div class="directorio-drive">
+<h3>Repositorio de Archivos PSD y Evidencias (Google Drive)</h3>
+<p>Accede directamente a cada carpeta organizada con el archivo editable <strong>.PSD</strong> y sus respectivas evidencias del antes y después:</p>
+<div class="grid-evidencias"><!-- 1. CIUDAD-DEL-CABO -->
+<div class="card-evidencia">
+<div>
+<div class="card-evidencia-num">Carpeta 01 • Fotomontaje</div>
+<div class="card-evidencia-titulo">CIUDAD-DEL-CABO</div>
+<p class="card-evidencia-desc">PSD editable, comparativa antes/después y miniatura de foto original.</p>
+</div>
+<div class="card-evidencia-links"><a href="https://drive.google.com/drive/folders/1MZfsDlvtlWofcT0LSQuGcdlfGtsWaTWf?usp=sharing" target="_blank" rel="noopener">Abrir carpeta Drive</a> <button type="button" onclick="abrirDetalleActividad('ciudadCabo')">Leer paso a paso</button></div>
+</div>
+<!-- 2. GLOBOS -->
+<div class="card-evidencia">
+<div>
+<div class="card-evidencia-num">Carpeta 02 • Escena</div>
+<div class="card-evidencia-titulo">GLOBOS</div>
+<p class="card-evidencia-desc">Eliminación, movimiento con detección de contenido y duplicación.</p>
+</div>
+<div class="card-evidencia-links"><a href="https://drive.google.com/drive/folders/1GBiEr7E4Gy3KYNS-jjOzpR6L8aYwNXrO?usp=sharing" target="_blank" rel="noopener">Abrir carpeta Drive</a> <button type="button" onclick="abrirDetalleActividad('globos')">Leer paso a paso</button></div>
+</div>
+<!-- 3. GRULLA -->
+<div class="card-evidencia">
+<div>
+<div class="card-evidencia-num">Carpeta 03 • Escena</div>
+<div class="card-evidencia-titulo">GRULLA</div>
+<p class="card-evidencia-desc">Duplicación de ave en rama e integración con máscara de hojas.</p>
+</div>
+<div class="card-evidencia-links"><a href="https://drive.google.com/drive/folders/17IYhmEdr-XE9waR9FhQYC98P3-HnvXQU?usp=drive_link" target="_blank" rel="noopener">Abrir carpeta Drive</a> <button type="button" onclick="abrirDetalleActividad('grulla')">Leer paso a paso</button></div>
+</div>
+<!-- 4. JIRAFA -->
+<div class="card-evidencia">
+<div>
+<div class="card-evidencia-num">Carpeta 04 • Escena doble</div>
+<div class="card-evidencia-titulo">JIRAFA</div>
+<p class="card-evidencia-desc">Montaje unificado de Jirafa y Jirafa 2 con reconstrucción de pastizal.</p>
+</div>
+<div class="card-evidencia-links"><a href="https://drive.google.com/drive/folders/1sdyVH5lpuiHG87qQuS0AwSikCwQ5Ob-g?usp=sharing" target="_blank" rel="noopener">Abrir carpeta Drive</a> <button type="button" onclick="abrirDetalleActividad('jirafa')">Leer paso a paso</button></div>
+</div>
+<!-- 5. PAYASOS -->
+<div class="card-evidencia">
+<div>
+<div class="card-evidencia-num">Carpeta 05 • Escena</div>
+<div class="card-evidencia-titulo">PAYASOS</div>
+<p class="card-evidencia-desc">Adición de dos peces payaso con escala de profundidad y aletas limpias.</p>
+</div>
+<div class="card-evidencia-links"><a href="https://drive.google.com/drive/folders/1x4MtvE4sY-sXuiDN1cC3o8W7-R4PbSm3?usp=drive_link" target="_blank" rel="noopener">Abrir carpeta Drive</a> <button type="button" onclick="abrirDetalleActividad('payasos')">Leer paso a paso</button></div>
+</div>
+<!-- 6. PECES -->
+<div class="card-evidencia">
+<div>
+<div class="card-evidencia-num">Carpeta 06 • Escena</div>
+<div class="card-evidencia-titulo">PECES</div>
+<p class="card-evidencia-desc">Retiro de pez pequeño conservando el degradado azul-verde del agua.</p>
+</div>
+<div class="card-evidencia-links"><a href="https://drive.google.com/drive/folders/1ERBluZSSG4rt61y26ZlC8Vh4uMzoxZvg?usp=sharing" target="_blank" rel="noopener">Abrir carpeta Drive</a> <button type="button" onclick="abrirDetalleActividad('peces')">Leer paso a paso</button></div>
+</div>
+<!-- 7. REBAÑO -->
+<div class="card-evidencia">
+<div>
+<div class="card-evidencia-num">Carpeta 07 • Escena</div>
+<div class="card-evidencia-titulo">REBAÑO</div>
+<p class="card-evidencia-desc">Retiro de oveja derecha, reconstrucción de césped y corrección de sombra.</p>
+</div>
+<div class="card-evidencia-links"><a href="https://drive.google.com/drive/folders/189ogfZjzFS8BrpVDJ6NHD3NfRKlQ0Uh8?usp=sharing" target="_blank" rel="noopener">Abrir carpeta Drive</a> <button type="button" onclick="abrirDetalleActividad('rebano')">Leer paso a paso</button></div>
+</div>
+<!-- 8. Retoca dos retratos -->
+<div class="card-evidencia">
+<div>
+<div class="card-evidencia-num">Carpeta 08 • Retoque (2 PSD)</div>
+<div class="card-evidencia-titulo">Retoca dos retratos</div>
+<p class="card-evidencia-desc">Retrato B/N de práctica y retrato propio con zoom al 100 % de zona retocada.</p>
+</div>
+<div class="card-evidencia-links"><a href="https://drive.google.com/drive/folders/1x1mMlEF_y7UNII8H8-0Js2xG6-a-gdTV?usp=sharing" target="_blank" rel="noopener">Abrir carpeta Drive</a> <button type="button" onclick="abrirDetalleActividad('retratoPractica')">Leer paso a paso</button></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Sección 05 -->
+<section class="seccion">
+<h2>05. Rúbrica de evaluación</h2>
+<div class="tabla-contenedor">
+<table>
+<thead>
+<tr>
+<th>Criterio</th>
+<th>Puntaje</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Seis escenas editadas según las consignas, con fondos reconstruidos y copias integradas.</td>
+<td>6</td>
+</tr>
+<tr>
+<td>Uso verificable de las seis herramientas de corrección, clonación y edición según el contenido.</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Fotomontaje propio en Ciudad del Cabo, con recorte, escala, luz y sombra coherentes.</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Retoque del retrato entregado y del retrato propio, con textura y expresión conservadas.</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Archivos editables organizados y comparaciones completas del antes y después.</td>
+<td>2</td>
+</tr>
+<tr class="total">
+<td>TOTAL</td>
+<td>20 puntos</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+</main><footer>
+<h3>Taller de Photoshop</h3>
+<p>Asignatura: Diseño Gráfico | Calificación: 20 puntos</p>
+<p>Universidad Central del Ecuador</p>
+</footer><!-- Modal interactivo para visualizar el Paso a Paso de cada actividad -->
+<div class="modal-overlay" id="modalActividad" onclick="cerrarModalSiFuera(event)">
+<div class="modal-caja" role="dialog" aria-modal="true" aria-labelledby="modalTitulo">
+<div class="modal-header">
+<div class="modal-header-info"><span id="modalEtiqueta">CARPETA DE EVIDENCIAS</span>
+<h3 id="modalTitulo">Título de la actividad</h3>
+</div>
+<button type="button" class="modal-cerrar" onclick="cerrarModal()" aria-label="Cerrar ventana">×</button></div>
+<div class="modal-body">
+<div class="modal-herramientas"><strong>Herramientas principales:</strong> <span id="modalHerramientas"></span></div>
+<h4>Procedimiento paso a paso realizado en Adobe Photoshop</h4>
+<ol class="modal-pasos" id="modalListaPasos"></ol>
+<div class="modal-evidencia-box"><strong>Contenido alojado en Google Drive:</strong>
+<p id="modalNotaEvidencia" style="margin-top: 5px;"></p>
+</div>
+</div>
+<div class="modal-footer"><a id="modalEnlaceDrive" class="modal-btn-drive" href="#" target="_blank" rel="noopener"> Abrir archivo PSD y evidencias en Google Drive </a> <button type="button" class="modal-btn-secundario" onclick="cerrarModal()">Cerrar</button></div>
+</div>
+</div>
+<script>
+    // Base de datos con la redacción paso a paso de cada ejercicio y su ruta exacta de Google Drive
+    const actividadesPhotoshop = {
+      rebano: {
+        carpeta: "Carpeta 07 • REBAÑO",
+        titulo: "01. Rebaño — Eliminación de elemento y reconstrucción de césped",
+        herramientas: "Rellenar según el contenido (Content-Aware Fill) y Tampón de clonar (S).",
+        driveUrl: "https://drive.google.com/drive/folders/189ogfZjzFS8BrpVDJ6NHD3NfRKlQ0Uh8?usp=sharing",
+        evidencia: "Archivo editable Rebano.psd con capas organizadas (Fondo original, Relleno según contenido, Clonación de textura y sombra) + captura comparativa Antes y Después.",
+        pasos: [
+          "<strong>Preparación no destructiva:</strong> Abre <em>Rebaño.jpg</em>, duplica la capa <em>Fondo</em> (Ctrl/Cmd + J) y nómbrala <em>Edición Rebaño</em> para conservar intacta la imagen original.",
+          "<strong>Selección de la oveja y su sombra:</strong> Con la herramienta <em>Lazo (L)</em>, rodea la oveja situada a la derecha incluyendo completamente su sombra proyectada sobre el pasto, dejando un margen suave de 5 a 10 px.",
+          "<strong>Relleno según el contenido:</strong> Ve a <em>Edición &gt; Rellenar según el contenido</em>, ajusta el área de muestreo verde exclusivamente sobre zonas limpias de césped cercano (excluyendo otras ovejas) y aplica el resultado en una capa nueva.",
+          "<strong>Perfeccionamiento de textura y sombra:</strong> Selecciona el <em>Tampón de clonar (S)</em> con un pincel difuso (opacidad 60–80 %, flujo 70 %) y muestrea briznas de césped adyacentes (Alt + clic) para eliminar repeticiones y nivelar la luminosidad donde estaba la sombra.",
+          "<strong>Verificación y guardado:</strong> Activa y desactiva la visibilidad de las capas superiores para comprobar la continuidad del verde y guarda el archivo en formato <strong>.PSD</strong>."
+        ]
+      },
+      peces: {
+        carpeta: "Carpeta 06 • PECES",
+        titulo: "02. Peces de coral — Retiro de pez y continuidad del degradado acuático",
+        herramientas: "Herramienta Parche (J) y Rellenar según el contenido.",
+        driveUrl: "https://drive.google.com/drive/folders/1ERBluZSSG4rt61y26ZlC8Vh4uMzoxZvg?usp=sharing",
+        evidencia: "Archivo editable Peces_coral.psd con capas de corrección identificadas + evidencia visual del Antes y Después mostrando la transición uniforme del agua.",
+        pasos: [
+          "<strong>Duplicación de capa base:</strong> Abre <em>Peces coral.jpg</em> y crea una capa duplicada de trabajo (<em>Corrección Agua</em>) manteniendo bloqueada la capa original.",
+          "<strong>Ubicación y selección del pez objetivo:</strong> Localiza un pez pequeño rodeado de agua abierta (lejos de bordes complejos de coral) y rodéalo con la herramienta <em>Lazo (L)</em> o <em>Parche (J)</em>.",
+          "<strong>Reconstrucción respetando el degradado:</strong> Arrastra la selección con el <em>Parche</em> en modo <em>Origen</em> hacia una franja de agua que tenga exactamente la misma transición tonal de azul a verde, o aplica <em>Rellenar según el contenido</em> con adaptación de color activada.",
+          "<strong>Suavizado tonal:</strong> Si queda alguna marca sutil en el degradado del agua, utiliza el <em>Pincel corrector (J)</em> con dureza 0 % para unificar el grano y la luminosidad.",
+          "<strong>Control de calidad y PSD:</strong> Revisa al 100 % que no existan cortes bruscos en el agua y guarda el archivo editable <strong>.PSD</strong>."
+        ]
+      },
+      payasos: {
+        carpeta: "Carpeta 05 • PAYASOS",
+        titulo: "03. Peces payaso — Duplicación, perspectiva y contorno de aletas",
+        herramientas: "Selección rápida / Pluma, Máscara de capa y Transformación libre (Ctrl/Cmd + T).",
+        driveUrl: "https://drive.google.com/drive/folders/1x4MtvE4sY-sXuiDN1cC3o8W7-R4PbSm3?usp=drive_link",
+        evidencia: "Archivo editable Peces_payasos.psd con dos capas independientes de peces duplicados y sus máscaras + comparativa Antes y Después.",
+        pasos: [
+          "<strong>Selección precisa de los peces fuente:</strong> Abre <em>Peces payasos.jpg</em> y selecciona dos peces existentes usando <em>Selección de objetos</em> o <em>Pluma (P)</em>, refinando el borde translúcido de las aletas desde <em>Seleccionar y aplicar máscara</em>.",
+          "<strong>Creación de capas con máscara:</strong> Duplica cada pez seleccionado en su propia capa (<em>Pez Payaso Copia 1</em> y <em>Pez Payaso Copia 2</em>) y añade una <em>Máscara de capa</em> para depurar cualquier halo del fondo original.",
+          "<strong>Escala y sensación de profundidad:</strong> Activa <em>Transformación libre (Ctrl/Cmd + T)</em> en el segundo pez, reduce su tamaño proporcionalmente y ubícalo en un plano más profundo de la composición (puedes voltearlo horizontalmente para variar su dirección).",
+          "<strong>Integración cromática y enfoque:</strong> Aplica un ligero ajuste de <em>Curvas</em> o <em>Tono/Saturación</em> con máscara de recorte al pez más lejano y un suave <em>Desenfoque gaussiano</em> (0.5 px) para simular la distancia bajo el agua.",
+          "<strong>Guardado final:</strong> Organiza las capas en un grupo llamado <em>Peces añadidos</em> y guarda el <strong>.PSD</strong>."
+        ]
+      },
+      globos: {
+        carpeta: "Carpeta 02 • GLOBOS",
+        titulo: "04. Globos aerostáticos — Eliminar, mover y duplicar en cielo",
+        herramientas: "Rellenar según el contenido, Movimiento con detección de contenido (J) y duplicación de capas.",
+        driveUrl: "https://drive.google.com/drive/folders/1GBiEr7E4Gy3KYNS-jjOzpR6L8aYwNXrO?usp=sharing",
+        evidencia: "Archivo editable Globos_aerostaticos.psd con capas separadas por cada operación + imagen comparativa Antes y Después.",
+        pasos: [
+          "<strong>Capa base de seguridad:</strong> Abre <em>Globos aerostáticos.jpg</em> y duplica la capa original antes de realizar modificaciones.",
+          "<strong>1) Eliminar un globo aislado:</strong> Selecciona un globo pequeño y aislado con <em>Lazo (L)</em>, aplica <em>Edición &gt; Rellenar según el contenido</em> y verifica que el gradiente azul del cielo quede limpio sin manchas.",
+          "<strong>2) Mover otro globo a un espacio libre:</strong> Selecciona la herramienta <em>Movimiento con detección de contenido (J)</em> en modo <em>Mover</em>, rodea un segundo globo y arrástralo hacia un área despejada del cielo; confirma con Enter para que Photoshop rellene automáticamente su posición anterior.",
+          "<strong>3) Duplicar un tercer globo:</strong> Selecciona un tercer globo con <em>Selección rápida (W)</em>, cópialo a una capa nueva (Ctrl/Cmd + J), ajusta su escala con <em>Transformación libre</em> y refina sus bordes con una máscara de capa suave.",
+          "<strong>Revisión del cielo y guardado:</strong> Inspecciona las tres zonas intervenidas para asegurar la uniformidad del cielo y guarda en formato <strong>.PSD</strong>."
+        ]
+      },
+      jirafa: {
+        carpeta: "Carpeta 04 • JIRAFA",
+        titulo: "05. Jirafa y Jirafa 2 — Reconstrucción de pastizal y composición doble",
+        herramientas: "Rellenar según el contenido, Tampón de clonar, Máscara de capa y Transformación libre.",
+        driveUrl: "https://drive.google.com/drive/folders/1sdyVH5lpuiHG87qQuS0AwSikCwQ5Ob-g?usp=sharing",
+        evidencia: "Un único archivo editable Jirafa_montaje.psd que integra ambas imágenes con capas organizadas + evidencia Antes y Después.",
+        pasos: [
+          "<strong>Eliminación en Jirafa 2:</strong> Abre <em>Jirafa 2.jpg</em> como documento principal. Duplica el fondo, rodea la jirafa original y aplica <em>Rellenar según el contenido</em>.",
+          "<strong>Recuperación del pastizal:</strong> Usa el <em>Tampón de clonar (S)</em> con pinceles de textura orgánica para reconstruir las líneas del horizonte, arbustos y pastizal donde estaba la jirafa.",
+          "<strong>Recorte desde Jirafa.jpg:</strong> Abre <em>Jirafa.jpg</em>, selecciona la jirafa con <em>Seleccionar sujeto</em>, perfecciona los bordes de las orejas, cuernos y patas en <em>Seleccionar y aplicar máscara</em> y llévala al lienzo de <em>Jirafa 2</em>.",
+          "<strong>Duplicación y escala:</strong> Ubica la primera jirafa recortada sobre el terreno, duplica su capa (Ctrl/Cmd + J) y aplica <em>Transformación libre</em> para crear una segunda jirafa más pequeña en segundo plano.",
+          "<strong>Integración de patas y sombras:</strong> Enmascara suavemente la base de las patas con un pincel de hierba para que queden ocultas entre el pastizal, añade sombras proyectadas acordes a la luz solar y guarda el montaje único en <strong>.PSD</strong>."
+        ]
+      },
+      grulla: {
+        carpeta: "Carpeta 03 • GRULLA",
+        titulo: "06. Grulla — Duplicación sobre rama e integración con follaje",
+        herramientas: "Selección, Máscara de capa y Transformación libre (Ctrl/Cmd + T).",
+        driveUrl: "https://drive.google.com/drive/folders/17IYhmEdr-XE9waR9FhQYC98P3-HnvXQU?usp=drive_link",
+        evidencia: "Archivo editable Grulla.psd con capa duplicada, máscara de integración en hojas y ajustes de luz + comparativa Antes y Después.",
+        pasos: [
+          "<strong>Selección del ave:</strong> Abre <em>Grulla.jpg</em> y selecciona la grulla con <em>Seleccionar sujeto</em> o <em>Pluma (P)</em>, cuidando el contorno del pico, cuello y plumaje.",
+          "<strong>Duplicación y reubicación en la rama:</strong> Copia la selección a una nueva capa (<em>Grulla Copia</em>) y muévela hacia otro tramo libre de la rama.",
+          "<strong>Ajuste de escala y postura:</strong> Usa <em>Transformación libre (Ctrl/Cmd + T)</em> para variar ligeramente su tamaño y ángulo de apoyo de modo que pose naturalmente sobre la rama.",
+          "<strong>Ocultamiento parcial detrás de las hojas:</strong> Añade una <em>Máscara de capa</em> a <em>Grulla Copia</em> y, con un pincel negro de borde definido (opacidad 100 %), pinta sobre las patas y la base del cuerpo donde pasan hojas por delante para lograr profundidad real.",
+          "<strong>Sombra de contacto y guardado:</strong> Crea una capa debajo de la grulla duplicada en modo <em>Multiplicar</em> para proyectar una sombra sutil sobre la rama y guarda el <strong>.PSD</strong>."
+        ]
+      },
+      ciudadCabo: {
+        carpeta: "Carpeta 01 • CIUDAD-DEL-CABO",
+        titulo: "07. Aparece en Ciudad del Cabo — Fotomontaje personal en paisaje",
+        herramientas: "Rellenar según el contenido, Tampón de clonar, Máscara de capa, Curvas/Equilibrio de color y Sombras.",
+        driveUrl: "https://drive.google.com/drive/folders/1MZfsDlvtlWofcT0LSQuGcdlfGtsWaTWf?usp=sharing",
+        evidencia: "Archivo editable Ciudad_del_Cabo.psd + comparativa Antes y Después + miniatura de la fotografía original de cuerpo entero.",
+        pasos: [
+          "<strong>Toma fotográfica previa:</strong> Captura una fotografía propia de cuerpo entero con los pies completamente visibles y dirección de luz lateral/natural coherente con la escena costera.",
+          "<strong>Retiro de la persona original:</strong> En <em>Ciudad del Cabo.jpg</em>, duplica la capa base y elimina a la persona original mediante <em>Rellenar según el contenido</em> y <em>Tampón de clonar</em>, reconstruyendo con precisión la línea del horizonte, la espuma de las olas y la textura de las rocas.",
+          "<strong>Recorte e inserción del sujeto:</strong> Recorta tu figura de cuerpo entero utilizando <em>Seleccionar sujeto</em> + <em>Máscara de capa</em> (evitando borrar píxeles) y colócala de pie sobre una de las rocas manteniendo una escala humana realista respecto al entorno.",
+          "<strong>Igualación de luz y color:</strong> Crea capas de ajuste de <em>Curvas</em> y <em>Equilibrio de color</em> enlazadas como <em>Máscara de recorte</em> (Alt + clic) sobre tu figura para igualar el contraste, la temperatura cálida/fría y la atmósfera del paisaje.",
+          "<strong>Sombra de contacto y proyectada:</strong> Crea una capa debajo de tu figura en modo <em>Multiplicar</em> (opacidad 45–65 %), pinta una sombra densa justo bajo las suelas sobre la roca y una sombra más difusa siguiendo la dirección de luz de las rocas cercanas. Guarda el <strong>.PSD</strong>."
+        ]
+      },
+      retratoPractica: {
+        carpeta: "Carpeta 08 • Retoca dos retratos",
+        titulo: "08A. Retrato de práctica (B/N) — Limpieza y suavizado conservando textura",
+        herramientas: "Pincel corrector puntual (J), Pincel corrector (J) y control de opacidad de capa.",
+        driveUrl: "https://drive.google.com/drive/folders/1x1mMlEF_y7UNII8H8-0Js2xG6-a-gdTV?usp=sharing",
+        evidencia: "Archivo editable Retrato_practica.psd + comparativa Antes y Después con acercamiento (zoom 100 %) de las zonas retocadas.",
+        pasos: [
+          "<strong>Flujo no destructivo en capas vacías:</strong> Abre <em>Retrato.jpg</em> (fotografía en blanco y negro) y crea dos capas vacías encima: <em>1. Corrección manchas</em> y <em>2. Suavizado líneas</em>.",
+          "<strong>Eliminación de imperfecciones puntuales:</strong> Selecciona el <em>Pincel corrector puntual (J)</em> con la opción <em>Muestrear todas las capas</em> activada y elimina manchas, granos y marcas temporales en rostro y cuello.",
+          "<strong>Suavizado natural de líneas de expresión:</strong> En la capa <em>2. Suavizado líneas</em>, utiliza el <em>Pincel corrector (J)</em> (muestreando <em>Actual e inferior</em>) para atenuar las arrugas más marcadas alrededor de los ojos y en la frente.",
+          "<strong>Control de opacidad y textura:</strong> Reduce la opacidad de la capa <em>2. Suavizado líneas</em> entre el 40 % y 60 % para conservar intactos los poros de la piel, las líneas naturales y la expresividad de la sonrisa.",
+          "<strong>Inspección y guardado:</strong> Compara el antes y el después al 100 % y guarda el archivo editable <strong>.PSD</strong>."
+        ]
+      },
+      retratoPropio: {
+        carpeta: "Carpeta 08 • Retoca dos retratos",
+        titulo: "08B. Retrato propio — Retoque localizado y ajuste tonal",
+        herramientas: "Pincel corrector puntual (J), Pincel corrector (J), Curvas / Niveles y Máscara de capa.",
+        driveUrl: "https://drive.google.com/drive/folders/1x1mMlEF_y7UNII8H8-0Js2xG6-a-gdTV?usp=sharing",
+        evidencia: "Archivo editable Retrato_propio.psd + evidencia comparativa Antes y Después a tamaño completo y con zoom al 100 %.",
+        pasos: [
+          "<strong>Captura y apertura:</strong> Abre tu fotografía de retrato tomada con iluminación suave y duplica la capa base para preservar el original.",
+          "<strong>Retoque localizado de piel y brillos:</strong> Sobre una capa nueva vacía, utiliza el <em>Pincel corrector puntual (J)</em> y el <em>Pincel corrector (J)</em> para corregir imperfecciones temporales, cabellos sueltos que distraigan y reducir brillos excesivos en frente o pómulos sin alisar artificialmente la piel.",
+          "<strong>Ajuste de luminosidad y contraste:</strong> Añade una capa de ajuste de <em>Curvas</em> o <em>Niveles</em> para equilibrar las luces altas, dar profundidad a las sombras y resaltar la mirada y expresión facial.",
+          "<strong>Verificación comparativa al 100 %:</strong> Alterna la visibilidad de todas las capas de retoque revisando el rostro tanto a pantalla completa como al 100 % de zoom para garantizar naturalidad.",
+          "<strong>Guardado final:</strong> Guarda el documento editable en formato <strong>.PSD</strong> dentro de la carpeta <em>Retoca dos retratos</em>."
+        ]
+      }
+    };
+
+    // Construye el HTML interno de la lista de pasos
+    function generarHtmlPasos(actividad) {
+      return actividad.pasos.map(paso => `<li>${paso}</li>`).join("");
+    }
+
+    // Abre el modal interactivo con el detalle paso a paso y enlace de Drive
+    function abrirDetalleActividad(clave) {
+      const act = actividadesPhotoshop[clave];
+      if (!act) return;
+
+      document.getElementById("modalEtiqueta").textContent = act.carpeta;
+      document.getElementById("modalTitulo").textContent = act.titulo;
+      document.getElementById("modalHerramientas").textContent = act.herramientas;
+      document.getElementById("modalListaPasos").innerHTML = generarHtmlPasos(act);
+      document.getElementById("modalNotaEvidencia").textContent = act.evidencia;
+      document.getElementById("modalEnlaceDrive").href = act.driveUrl;
+
+      const modal = document.getElementById("modalActividad");
+      modal.classList.add("abierto");
+      document.body.style.overflow = "hidden";
+    }
+
+    // Cierra el modal
+    function cerrarModal() {
+      const modal = document.getElementById("modalActividad");
+      modal.classList.remove("abierto");
+      document.body.style.overflow = "";
+    }
+
+    // Cierra el modal al hacer clic fuera de la caja
+    function cerrarModalSiFuera(event) {
+      if (event.target.id === "modalActividad") {
+        cerrarModal();
+      }
+    }
+
+    // Permite cerrar con la tecla Escape
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") {
+        cerrarModal();
+      }
+    });
+
+    // Alterna la vista expandida de todos los pasos a paso directamente en la página
+    let todosExpandidos = false;
+    function alternarTodosLosPasos() {
+      todosExpandidos = !todosExpandidos;
+      const boton = document.getElementById("btnToggleAll");
+
+      Object.keys(actividadesPhotoshop).forEach(clave => {
+        const contenedorInline = document.getElementById("inline-" + clave);
+        if (!contenedorInline) return;
+
+        if (todosExpandidos) {
+          const act = actividadesPhotoshop[clave];
+          contenedorInline.innerHTML = `
+            <h4>Paso a paso realizado en Photoshop</h4>
+            <ol>${generarHtmlPasos(act)}</ol>
+          `;
+          contenedorInline.classList.add("activo");
+        } else {
+          contenedorInline.classList.remove("activo");
+        }
+      });
+
+      boton.textContent = todosExpandidos
+        ? "Ocultar pasos a paso expandidos"
+        : "Expandir todos los pasos a paso";
+    }
+  </script>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797542967926-meenabzyv","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><br /></p>\n<style>\n    /* Reset y base */\n    * {\n      margin: 0;\n      padding: 0;\n      box-sizing: border-box;\n    }\n\n    :root {\n      --azul-oscuro: #001d50;\n      --azul-uce: #0755a5;\n      --azul-claro: #087fbd;\n      --azul-acento: #31a9e8;\n      --fondo-pagina: #f1f3f8;\n      --texto-principal: #292d3e;\n      --texto-secundario: #5a6478;\n      --borde-suave: #e1e8f0;\n      --verde-drive: #137333;\n      --verde-drive-bg: #e6f4ea;\n    }\n\n    html {\n      scroll-behavior: smooth;\n    }\n\n    body {\n      font-family: Arial, Helvetica, sans-serif;\n      background: var(--fondo-pagina);\n      color: var(--texto-principal);\n      line-height: 1.7;\n    }\n\n    /* Encabezado institucional */\n    header {\n      background: linear-gradient(135deg, var(--azul-oscuro), var(--azul-uce), var(--azul-claro));\n      color: white;\n      text-align: center;\n      padding: 60px 20px;\n      position: relative;\n      box-shadow: 0 4px 20px rgba(0, 29, 80, 0.18);\n    }\n\n    .institucion-badge {\n      display: block;\n      font-size: 12px;\n      letter-spacing: 2px;\n      text-transform: uppercase;\n      color: #b7d7ff;\n      margin-bottom: 12px;\n      font-weight: bold;\n    }\n\n    header h1 {\n      font-size: 36px;\n      margin: 16px 0 10px;\n      letter-spacing: -0.5px;\n    }\n\n    header p {\n      color: #dceaff;\n      font-size: 17px;\n      max-width: 720px;\n      margin: 0 auto;\n    }\n\n    .etiqueta {\n      display: inline-block;\n      background: var(--azul-acento);\n      color: #ffffff;\n      padding: 7px 18px;\n      border-radius: 20px;\n      font-size: 12px;\n      font-weight: bold;\n      letter-spacing: 0.8px;\n    }\n\n    /* Contenedor principal */\n    .contenedor {\n      width: 92%;\n      max-width: 1150px;\n      margin: 35px auto;\n    }\n\n    /* Tarjetas de datos generales */\n    .datos {\n      display: grid;\n      grid-template-columns: repeat(4, 1fr);\n      gap: 15px;\n      margin-bottom: 30px;\n    }\n\n    .datos div {\n      background: white;\n      padding: 20px;\n      text-align: center;\n      border-radius: 12px;\n      box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);\n      border-top: 3px solid var(--azul-uce);\n    }\n\n    .datos strong {\n      display: block;\n      color: var(--azul-uce);\n      font-size: 13px;\n      text-transform: uppercase;\n      letter-spacing: 0.6px;\n      margin-bottom: 4px;\n    }\n\n    /* Bloque de objetivo */\n    .objetivo {\n      background: #e2efff;\n      border-left: 5px solid var(--azul-claro);\n      padding: 25px;\n      border-radius: 10px;\n      margin-bottom: 35px;\n    }\n\n    .objetivo h2,\n    .objetivo h3 {\n      color: #064d91;\n      margin-bottom: 10px;\n    }\n\n    /* Secciones */\n    .seccion {\n      background: white;\n      padding: 32px;\n      border-radius: 15px;\n      margin-bottom: 30px;\n      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);\n    }\n\n    .seccion-cabecera {\n      display: flex;\n      flex-wrap: wrap;\n      justify-content: space-between;\n      align-items: center;\n      gap: 12px;\n      border-bottom: 2px solid #e6edf5;\n      padding-bottom: 14px;\n      margin-bottom: 18px;\n    }\n\n    .seccion h2 {\n      color: var(--azul-uce);\n      font-size: 25px;\n      margin-bottom: 0;\n    }\n\n    .seccion > h2 {\n      border-bottom: 2px solid #e6edf5;\n      padding-bottom: 12px;\n      margin-bottom: 18px;\n    }\n\n    .descripcion {\n      color: var(--texto-secundario);\n      margin-bottom: 25px;\n    }\n\n    /* Botón de alternar vista expandida */\n    .btn-toggle-all {\n      background: #eef5ff;\n      color: var(--azul-uce);\n      border: 1px solid #c6defa;\n      padding: 9px 16px;\n      border-radius: 8px;\n      font-size: 13px;\n      font-weight: bold;\n      cursor: pointer;\n      transition: all 0.25s ease;\n    }\n\n    .btn-toggle-all:hover {\n      background: var(--azul-uce);\n      color: white;\n    }\n\n    /* Grid de tarjetas */\n    .tarjetas {\n      display: grid;\n      grid-template-columns: repeat(2, 1fr);\n      gap: 22px;\n    }\n\n    .tarjeta {\n      background: #f7f9fc;\n      border: 1px solid var(--borde-suave);\n      border-radius: 12px;\n      padding: 24px;\n      transition: all 0.28s ease;\n      display: flex;\n      flex-direction: column;\n      justify-content: space-between;\n    }\n\n    .tarjeta:hover {\n      transform: translateY(-4px);\n      box-shadow: 0 8px 20px rgba(7, 85, 165, 0.12);\n      border-color: #bfd7f2;\n    }\n\n    .tarjeta-top {\n      display: flex;\n      justify-content: space-between;\n      align-items: flex-start;\n      gap: 10px;\n      margin-bottom: 10px;\n    }\n\n    .tarjeta h3 {\n      color: #0867ae;\n      font-size: 19px;\n      margin-bottom: 0;\n    }\n\n    .badge-carpeta {\n      background: #e6effa;\n      color: var(--azul-uce);\n      font-size: 11px;\n      font-weight: bold;\n      padding: 4px 10px;\n      border-radius: 6px;\n      white-space: nowrap;\n      border: 1px solid #cde0f7;\n    }\n\n    .tarjeta p {\n      margin-bottom: 12px;\n      color: #374151;\n      font-size: 15px;\n    }\n\n    .herramienta {\n      display: inline-block;\n      background: #dceeff;\n      color: var(--azul-uce);\n      padding: 7px 12px;\n      border-radius: 7px;\n      font-size: 13px;\n      font-weight: bold;\n      margin-top: 6px;\n    }\n\n    /* Barra de acciones de cada actividad (Paso a paso + Drive) */\n    .acciones-actividad {\n      display: flex;\n      flex-wrap: wrap;\n      gap: 10px;\n      margin-top: 18px;\n      padding-top: 15px;\n      border-top: 1px dashed #d5dfec;\n    }\n\n    .btn-paso {\n      flex: 1 1 auto;\n      background: var(--azul-uce);\n      color: #ffffff;\n      border: none;\n      padding: 10px 14px;\n      border-radius: 8px;\n      font-size: 13px;\n      font-weight: bold;\n      cursor: pointer;\n      text-align: center;\n      transition: background 0.25s ease;\n    }\n\n    .btn-paso:hover {\n      background: var(--azul-oscuro);\n    }\n\n    .btn-drive {\n      flex: 1 1 auto;\n      display: inline-flex;\n      align-items: center;\n      justify-content: center;\n      gap: 6px;\n      background: var(--verde-drive-bg);\n      color: var(--verde-drive);\n      border: 1px solid #b7dfc2;\n      padding: 10px 14px;\n      border-radius: 8px;\n      font-size: 13px;\n      font-weight: bold;\n      text-decoration: none;\n      transition: all 0.25s ease;\n    }\n\n    .btn-drive:hover {\n      background: var(--verde-drive);\n      color: #ffffff;\n      border-color: var(--verde-drive);\n    }\n\n    /* Panel inline desplegable (para modo expandir todos) */\n    .paso-inline {\n      display: none;\n      margin-top: 16px;\n      background: #ffffff;\n      border: 1px solid #cfe0f5;\n      border-left: 4px solid var(--azul-uce);\n      border-radius: 8px;\n      padding: 16px 18px;\n    }\n\n    .paso-inline.activo {\n      display: block;\n    }\n\n    .paso-inline h4 {\n      color: var(--azul-oscuro);\n      font-size: 14px;\n      margin-bottom: 10px;\n      text-transform: uppercase;\n      letter-spacing: 0.4px;\n    }\n\n    .paso-inline ol {\n      padding-left: 20px;\n      font-size: 14px;\n      color: #334155;\n    }\n\n    .paso-inline li {\n      margin-bottom: 8px;\n    }\n\n    /* Sección 02: Ciudad del Cabo */\n    .bloque-imagen {\n      display: flex;\n      align-items: center;\n      justify-content: space-between;\n      gap: 25px;\n      margin: 20px 0 25px;\n      background: #f7f9fc;\n      padding: 24px;\n      border-radius: 12px;\n      border: 1px solid var(--borde-suave);\n    }\n\n    .bloque-imagen-texto {\n      flex: 1;\n    }\n\n    .bloque-imagen h3 {\n      color: var(--azul-uce);\n      font-size: 20px;\n      margin-bottom: 10px;\n    }\n\n    .bloque-imagen-visual {\n      width: 260px;\n      flex-shrink: 0;\n      background: linear-gradient(135deg, #0755a5, #31a9e8);\n      color: white;\n      border-radius: 10px;\n      padding: 18px;\n      text-align: center;\n      box-shadow: 0 4px 12px rgba(7, 85, 165, 0.2);\n    }\n\n    .bloque-imagen-visual strong {\n      display: block;\n      font-size: 14px;\n      margin-bottom: 4px;\n    }\n\n    .bloque-imagen-visual span {\n      font-size: 12px;\n      color: #e0f2fe;\n    }\n\n    .instrucciones {\n      padding-left: 25px;\n      margin-bottom: 20px;\n    }\n\n    .instrucciones li {\n      margin-bottom: 12px;\n    }\n\n    /* Dos columnas (Sección 03) */\n    .dos-columnas {\n      display: grid;\n      grid-template-columns: repeat(2, 1fr);\n      gap: 20px;\n    }\n\n    /* Directorio de Entrega y Evidencias en Sección 04 */\n    .directorio-drive {\n      margin-top: 22px;\n      background: #f8fafc;\n      border: 1px solid #d8e3f0;\n      border-radius: 12px;\n      padding: 22px;\n    }\n\n    .directorio-drive h3 {\n      color: var(--azul-oscuro);\n      font-size: 18px;\n      margin-bottom: 6px;\n    }\n\n    .directorio-drive > p {\n      font-size: 14px;\n      color: var(--texto-secundario);\n      margin-bottom: 18px;\n    }\n\n    .grid-evidencias {\n      display: grid;\n      grid-template-columns: repeat(4, 1fr);\n      gap: 14px;\n    }\n\n    .card-evidencia {\n      background: #ffffff;\n      border: 1px solid #dce6f2;\n      border-radius: 10px;\n      padding: 15px;\n      display: flex;\n      flex-direction: column;\n      justify-content: space-between;\n      transition: all 0.25s ease;\n    }\n\n    .card-evidencia:hover {\n      border-color: var(--azul-claro);\n      box-shadow: 0 6px 16px rgba(8, 127, 189, 0.12);\n      transform: translateY(-2px);\n    }\n\n    .card-evidencia-num {\n      font-size: 11px;\n      font-weight: bold;\n      color: var(--azul-claro);\n      text-transform: uppercase;\n      margin-bottom: 4px;\n    }\n\n    .card-evidencia-titulo {\n      font-size: 15px;\n      font-weight: bold;\n      color: var(--azul-oscuro);\n      margin-bottom: 6px;\n    }\n\n    .card-evidencia-desc {\n      font-size: 12px;\n      color: var(--texto-secundario);\n      margin-bottom: 14px;\n      line-height: 1.45;\n    }\n\n    .card-evidencia-links {\n      display: flex;\n      flex-direction: column;\n      gap: 7px;\n    }\n\n    .card-evidencia-links a {\n      display: block;\n      text-align: center;\n      background: #f0f6ff;\n      color: var(--azul-uce);\n      border: 1px solid #cde0f7;\n      padding: 8px 10px;\n      border-radius: 7px;\n      font-size: 12px;\n      font-weight: bold;\n      text-decoration: none;\n      transition: 0.2s;\n    }\n\n    .card-evidencia-links a:hover {\n      background: var(--azul-uce);\n      color: #ffffff;\n    }\n\n    .card-evidencia-links button {\n      background: #ffffff;\n      color: #475569;\n      border: 1px solid #cbd5e1;\n      padding: 7px 10px;\n      border-radius: 7px;\n      font-size: 12px;\n      font-weight: bold;\n      cursor: pointer;\n      transition: 0.2s;\n    }\n\n    .card-evidencia-links button:hover {\n      background: #f1f5f9;\n      color: var(--azul-oscuro);\n    }\n\n    /* Tabla de rúbrica */\n    .tabla-contenedor {\n      overflow-x: auto;\n    }\n\n    table {\n      width: 100%;\n      border-collapse: collapse;\n      margin: 20px 0;\n    }\n\n    th {\n      background: var(--azul-uce);\n      color: white;\n      padding: 15px;\n      text-align: left;\n    }\n\n    td {\n      padding: 15px;\n      border-bottom: 1px solid var(--borde-suave);\n    }\n\n    td:last-child {\n      text-align: center;\n      font-weight: bold;\n    }\n\n    tr:hover {\n      background: #f3f8ff;\n    }\n\n    .total {\n      background: #dceeff;\n      color: #064d91;\n      font-weight: bold;\n    }\n\n    .enlace {\n      display: inline-block;\n      background: var(--azul-claro);\n      color: white;\n      padding: 11px 22px;\n      border-radius: 8px;\n      text-decoration: none;\n      font-weight: bold;\n      margin-top: 10px;\n      transition: background 0.25s;\n    }\n\n    .enlace:hover {\n      background: #064d91;\n    }\n\n    /* Archivos descargables UCE */\n    .archivos {\n      display: grid;\n      grid-template-columns: repeat(3, 1fr);\n      gap: 15px;\n    }\n\n    .archivos a {\n      background: #f0f6ff;\n      border: 1px solid #d4e5fa;\n      padding: 15px;\n      border-radius: 8px;\n      text-decoration: none;\n      color: var(--azul-uce);\n      text-align: center;\n      font-weight: bold;\n      transition: 0.3s;\n    }\n\n    .archivos a:hover {\n      background: var(--azul-uce);\n      color: white;\n    }\n\n    /* Modal interactivo de Paso a Paso y Evidencias */\n    .modal-overlay {\n      position: fixed;\n      inset: 0;\n      background: rgba(0, 29, 80, 0.65);\n      backdrop-filter: blur(3px);\n      display: none;\n      align-items: center;\n      justify-content: center;\n      padding: 20px;\n      z-index: 1000;\n    }\n\n    .modal-overlay.abierto {\n      display: flex;\n    }\n\n    .modal-caja {\n      background: #ffffff;\n      width: 100%;\n      max-width: 740px;\n      max-height: 90vh;\n      border-radius: 16px;\n      overflow: hidden;\n      display: flex;\n      flex-direction: column;\n      box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);\n      animation: modalEntrada 0.22s ease-out;\n    }\n\n    @keyframes modalEntrada {\n      from {\n        opacity: 0;\n        transform: translateY(14px) scale(0.98);\n      }\n      to {\n        opacity: 1;\n        transform: translateY(0) scale(1);\n      }\n    }\n\n    .modal-header {\n      background: linear-gradient(135deg, var(--azul-oscuro), var(--azul-uce));\n      color: white;\n      padding: 22px 26px;\n      display: flex;\n      justify-content: space-between;\n      align-items: flex-start;\n      gap: 15px;\n    }\n\n    .modal-header-info span {\n      display: inline-block;\n      background: rgba(255, 255, 255, 0.16);\n      padding: 4px 12px;\n      border-radius: 20px;\n      font-size: 11px;\n      font-weight: bold;\n      letter-spacing: 0.6px;\n      margin-bottom: 8px;\n    }\n\n    .modal-header-info h3 {\n      font-size: 22px;\n      margin: 0;\n    }\n\n    .modal-cerrar {\n      background: rgba(255, 255, 255, 0.15);\n      border: none;\n      color: white;\n      width: 34px;\n      height: 34px;\n      border-radius: 50%;\n      font-size: 20px;\n      cursor: pointer;\n      display: flex;\n      align-items: center;\n      justify-content: center;\n      flex-shrink: 0;\n      transition: background 0.2s;\n    }\n\n    .modal-cerrar:hover {\n      background: rgba(255, 255, 255, 0.3);\n    }\n\n    .modal-body {\n      padding: 26px;\n      overflow-y: auto;\n    }\n\n    .modal-herramientas {\n      background: #eef6ff;\n      border-left: 4px solid var(--azul-claro);\n      padding: 12px 16px;\n      border-radius: 8px;\n      margin-bottom: 20px;\n      font-size: 14px;\n      color: #064d91;\n    }\n\n    .modal-body h4 {\n      color: var(--azul-oscuro);\n      font-size: 16px;\n      margin-bottom: 12px;\n      border-bottom: 1px solid var(--borde-suave);\n      padding-bottom: 8px;\n    }\n\n    .modal-pasos {\n      padding-left: 22px;\n      margin-bottom: 22px;\n    }\n\n    .modal-pasos li {\n      margin-bottom: 12px;\n      color: #292d3e;\n      font-size: 15px;\n    }\n\n    .modal-pasos li strong {\n      color: var(--azul-uce);\n    }\n\n    .modal-evidencia-box {\n      background: #f8fafc;\n      border: 1px solid #d8e3f0;\n      border-radius: 10px;\n      padding: 16px;\n      font-size: 14px;\n      color: #334155;\n    }\n\n    .modal-footer {\n      padding: 16px 26px;\n      background: #f1f5f9;\n      border-top: 1px solid var(--borde-suave);\n      display: flex;\n      flex-wrap: wrap;\n      justify-content: space-between;\n      align-items: center;\n      gap: 12px;\n    }\n\n    .modal-btn-drive {\n      display: inline-flex;\n      align-items: center;\n      gap: 8px;\n      background: var(--verde-drive);\n      color: white;\n      padding: 11px 20px;\n      border-radius: 8px;\n      text-decoration: none;\n      font-weight: bold;\n      font-size: 14px;\n      transition: background 0.2s;\n    }\n\n    .modal-btn-drive:hover {\n      background: #0d5625;\n    }\n\n    .modal-btn-secundario {\n      background: white;\n      color: #334155;\n      border: 1px solid #cbd5e1;\n      padding: 10px 18px;\n      border-radius: 8px;\n      font-weight: bold;\n      font-size: 14px;\n      cursor: pointer;\n    }\n\n    .modal-btn-secundario:hover {\n      background: #e2e8f0;\n    }\n\n    /* Footer */\n    footer {\n      background: var(--azul-oscuro);\n      color: white;\n      text-align: center;\n      padding: 38px 15px;\n      margin-top: 45px;\n    }\n\n    footer h3 {\n      margin-bottom: 6px;\n      font-size: 20px;\n    }\n\n    footer p {\n      color: #c7d9ef;\n      font-size: 14px;\n      margin-top: 4px;\n    }\n\n    /* Responsividad */\n    @media (max-width: 960px) {\n      .grid-evidencias {\n        grid-template-columns: repeat(2, 1fr);\n      }\n    }\n\n    @media (max-width: 768px) {\n      .datos {\n        grid-template-columns: repeat(2, 1fr);\n      }\n\n      .tarjetas,\n      .dos-columnas {\n        grid-template-columns: 1fr;\n      }\n\n      .archivos {\n        grid-template-columns: repeat(2, 1fr);\n      }\n\n      .bloque-imagen {\n        flex-direction: column;\n      }\n\n      .bloque-imagen-visual {\n        width: 100%;\n      }\n\n      header h1 {\n        font-size: 27px;\n      }\n    }\n\n    @media (max-width: 480px) {\n      .archivos,\n      .grid-evidencias {\n        grid-template-columns: 1fr;\n      }\n    }\n  </style>\n<header><span class=\"institucion-badge\">Universidad Central del Ecuador • Facultad de Artes</span> <span class=\"etiqueta\">TALLER PRÁCTICO</span>\n<h1>Taller de Photoshop</h1>\n<p>Edición de escenas, fotomontaje y retoque de retratos</p>\n</header><main class=\"contenedor\"><!-- Datos generales -->\n<section class=\"datos\">\n<div><strong>Asignatura</strong>Diseño Gráfico</div>\n<div><strong>Modalidad</strong>Individual</div>\n<div><strong>Duración</strong>3 horas</div>\n<div><strong>Calificación</strong>20 puntos</div>\n</section>\n<!-- Objetivo -->\n<section class=\"objetivo\">\n<h2>Objetivo del taller</h2>\n<p>Eliminar, mover y duplicar elementos de una fotografía, reconstruir el fondo e integrar fotografías propias en un montaje y en un ejercicio de retoque facial.</p>\n</section>\n<!-- Sección 01 -->\n<section class=\"seccion\">\n<div class=\"seccion-cabecera\">\n<h2>01. Transforma las escenas</h2>\n<button type=\"button\" class=\"btn-toggle-all\" id=\"btnToggleAll\" onclick=\"alternarTodosLosPasos()\"> Expandir todos los pasos a paso </button></div>\n<p class=\"descripcion\">Trabaja con las imágenes entregadas por el docente. Conserva la capa original y guarda cada ejercicio en formato PSD con las capas de edición identificadas. Haz clic en cada actividad para revisar el procedimiento detallado paso a paso y acceder a su carpeta de evidencias en Google Drive.</p>\n<div class=\"tarjetas\"><!-- 1. Rebaño -->\n<article class=\"tarjeta\">\n<div>\n<div class=\"tarjeta-top\">\n<h3>Rebaño</h3>\n<span class=\"badge-carpeta\">Carpeta: REBAÑO</span></div>\n<p>Retira la oveja que está separada del grupo, a la derecha. Reconstruye el espacio con el mismo verde y la textura del césped cercano. Corrige también la sombra.</p>\n<span class=\"herramienta\">Rellenar según el contenido y Tampón de clonar</span></div>\n<div>\n<div class=\"acciones-actividad\"><button type=\"button\" class=\"btn-paso\" onclick=\"abrirDetalleActividad('rebano')\">Ver paso a paso y evidencias</button> <a class=\"btn-drive\" href=\"https://drive.google.com/drive/folders/189ogfZjzFS8BrpVDJ6NHD3NfRKlQ0Uh8?usp=sharing\" target=\"_blank\" rel=\"noopener\">Abrir Drive (PSD + Evidencias)</a></div>\n<div class=\"paso-inline\" id=\"inline-rebano\"></div>\n</div>\n</article>\n<!-- 2. Peces de coral -->\n<article class=\"tarjeta\">\n<div>\n<div class=\"tarjeta-top\">\n<h3>Peces de coral</h3>\n<span class=\"badge-carpeta\">Carpeta: PECES</span></div>\n<p>Retira un pez pequeño que esté rodeado de agua y reconstruye el fondo. Conserva la transición de azul a verde del agua.</p>\n<span class=\"herramienta\">Parche o Rellenar según el contenido</span></div>\n<div>\n<div class=\"acciones-actividad\"><button type=\"button\" class=\"btn-paso\" onclick=\"abrirDetalleActividad('peces')\">Ver paso a paso y evidencias</button> <a class=\"btn-drive\" href=\"https://drive.google.com/drive/folders/1ERBluZSSG4rt61y26ZlC8Vh4uMzoxZvg?usp=sharing\" target=\"_blank\" rel=\"noopener\">Abrir Drive (PSD + Evidencias)</a></div>\n<div class=\"paso-inline\" id=\"inline-peces\"></div>\n</div>\n</article>\n<!-- 3. Peces payaso -->\n<article class=\"tarjeta\">\n<div>\n<div class=\"tarjeta-top\">\n<h3>Peces payaso</h3>\n<span class=\"badge-carpeta\">Carpeta: PAYASOS</span></div>\n<p>Añade dos peces a partir de los que ya están en la fotografía. Coloca uno más pequeño para que parezca más lejano y conserva el contorno de las aletas.</p>\n<span class=\"herramienta\">Selección, máscara de capa y Transformación libre</span></div>\n<div>\n<div class=\"acciones-actividad\"><button type=\"button\" class=\"btn-paso\" onclick=\"abrirDetalleActividad('payasos')\">Ver paso a paso y evidencias</button> <a class=\"btn-drive\" href=\"https://drive.google.com/drive/folders/1x4MtvE4sY-sXuiDN1cC3o8W7-R4PbSm3?usp=drive_link\" target=\"_blank\" rel=\"noopener\">Abrir Drive (PSD + Evidencias)</a></div>\n<div class=\"paso-inline\" id=\"inline-payasos\"></div>\n</div>\n</article>\n<!-- 4. Globos aerostáticos -->\n<article class=\"tarjeta\">\n<div>\n<div class=\"tarjeta-top\">\n<h3>Globos aerostáticos</h3>\n<span class=\"badge-carpeta\">Carpeta: GLOBOS</span></div>\n<p>Elimina un globo aislado, mueve otro a un espacio libre y añade una copia de un tercer globo. Revisa el cielo en las zonas modificadas.</p>\n<span class=\"herramienta\">Rellenar según el contenido, Movimiento con detección de contenido y duplicación de capas</span></div>\n<div>\n<div class=\"acciones-actividad\"><button type=\"button\" class=\"btn-paso\" onclick=\"abrirDetalleActividad('globos')\">Ver paso a paso y evidencias</button> <a class=\"btn-drive\" href=\"https://drive.google.com/drive/folders/1GBiEr7E4Gy3KYNS-jjOzpR6L8aYwNXrO?usp=sharing\" target=\"_blank\" rel=\"noopener\">Abrir Drive (PSD + Evidencias)</a></div>\n<div class=\"paso-inline\" id=\"inline-globos\"></div>\n</div>\n</article>\n<!-- 5. Jirafa y Jirafa 2 -->\n<article class=\"tarjeta\">\n<div>\n<div class=\"tarjeta-top\">\n<h3>Jirafa y Jirafa 2</h3>\n<span class=\"badge-carpeta\">Carpeta: JIRAFA</span></div>\n<p>En Jirafa 2, elimina la jirafa original y recupera la continuidad del pastizal. Incorpora una jirafa recortada de Jirafa y agrega una segunda copia a distinta escala.</p>\n<span class=\"herramienta\">Rellenar según el contenido, Tampón de clonar, máscara de capa y Transformación libre</span></div>\n<div>\n<div class=\"acciones-actividad\"><button type=\"button\" class=\"btn-paso\" onclick=\"abrirDetalleActividad('jirafa')\">Ver paso a paso y evidencias</button> <a class=\"btn-drive\" href=\"https://drive.google.com/drive/folders/1sdyVH5lpuiHG87qQuS0AwSikCwQ5Ob-g?usp=sharing\" target=\"_blank\" rel=\"noopener\">Abrir Drive (PSD + Evidencias)</a></div>\n<div class=\"paso-inline\" id=\"inline-jirafa\"></div>\n</div>\n</article>\n<!-- 6. Grulla -->\n<article class=\"tarjeta\">\n<div>\n<div class=\"tarjeta-top\">\n<h3>Grulla</h3>\n<span class=\"badge-carpeta\">Carpeta: GRULLA</span></div>\n<p>Duplica el ave y ubícala en otro tramo de la rama. Ajusta el tamaño y deja que algunas hojas cubran parcialmente la base de la copia.</p>\n<span class=\"herramienta\">Selección, máscara de capa y Transformación libre</span></div>\n<div>\n<div class=\"acciones-actividad\"><button type=\"button\" class=\"btn-paso\" onclick=\"abrirDetalleActividad('grulla')\">Ver paso a paso y evidencias</button> <a class=\"btn-drive\" href=\"https://drive.google.com/drive/folders/17IYhmEdr-XE9waR9FhQYC98P3-HnvXQU?usp=drive_link\" target=\"_blank\" rel=\"noopener\">Abrir Drive (PSD + Evidencias)</a></div>\n<div class=\"paso-inline\" id=\"inline-grulla\"></div>\n</div>\n</article>\n</div>\n</section>\n<!-- Sección 02 -->\n<section class=\"seccion\">\n<h2>02. Aparece en Ciudad del Cabo</h2>\n<div class=\"bloque-imagen\">\n<div class=\"bloque-imagen-texto\">\n<h3>Fotomontaje personal</h3>\n<p>Integra una fotografía propia en el paisaje, cuidando la perspectiva, iluminación, tamaño y sombras.</p>\n</div>\n<div class=\"bloque-imagen-visual\"><strong>Carpeta: CIUDAD-DEL-CABO</strong> <span>Archivo PSD + Antes/Después + Miniatura original</span></div>\n</div>\n<ol class=\"instrucciones\">\n<li><strong>Tómate una foto de cuerpo entero:</strong> con los pies visibles y una iluminación parecida a la del paisaje.</li>\n<li><strong>Retira a la persona original:</strong> conserva las olas, el horizonte y la textura de las rocas.</li>\n<li><strong>Incorpora tu fotografía:</strong> utiliza una máscara de capa y ubica tus pies sobre una roca.</li>\n<li><strong>Integra tu figura:</strong> ajusta el brillo, color y añade una sombra suave debajo de los pies.</li>\n</ol>\n<div class=\"acciones-actividad\"><button type=\"button\" class=\"btn-paso\" onclick=\"abrirDetalleActividad('ciudadCabo')\">Ver paso a paso detallado y evidencias</button> <a class=\"btn-drive\" href=\"https://drive.google.com/drive/folders/1MZfsDlvtlWofcT0LSQuGcdlfGtsWaTWf?usp=sharing\" target=\"_blank\" rel=\"noopener\">Abrir Drive: CIUDAD-DEL-CABO (PSD + Evidencias)</a></div>\n<div class=\"paso-inline\" id=\"inline-ciudadCabo\"></div>\n</section>\n<!-- Sección 03 -->\n<section class=\"seccion\">\n<h2>03. Retoca dos retratos</h2>\n<div class=\"dos-columnas\">\n<article class=\"tarjeta\">\n<div>\n<div class=\"tarjeta-top\">\n<h3>Retrato de práctica</h3>\n<span class=\"badge-carpeta\">Carpeta: Retoca dos retratos</span></div>\n<p>Abre la fotografía en blanco y negro entregada por el docente. Corrige las manchas del rostro y cuello utilizando el Pincel corrector puntual.</p>\n<p>Utiliza el Pincel corrector para suavizar las líneas más marcadas alrededor de los ojos o en la frente. Ajusta la opacidad de la capa conservando la textura de la piel y la sonrisa.</p>\n</div>\n<div>\n<div class=\"acciones-actividad\"><button type=\"button\" class=\"btn-paso\" onclick=\"abrirDetalleActividad('retratoPractica')\">Ver paso a paso (Práctica)</button> <a class=\"btn-drive\" href=\"https://drive.google.com/drive/folders/1x1mMlEF_y7UNII8H8-0Js2xG6-a-gdTV?usp=sharing\" target=\"_blank\" rel=\"noopener\">Abrir Drive (PSD + Evidencias)</a></div>\n<div class=\"paso-inline\" id=\"inline-retratoPractica\"></div>\n</div>\n</article>\n<article class=\"tarjeta\">\n<div>\n<div class=\"tarjeta-top\">\n<h3>Retrato propio</h3>\n<span class=\"badge-carpeta\">Carpeta: Retoca dos retratos</span></div>\n<p>Tómate una fotografía de rostro con luz suave y una expresión elegida por ti.</p>\n<p>Realiza un retoque localizado de manchas temporales, brillos o detalles que distraigan. Aplica Curvas o Niveles para mejorar la luminosidad y destacar la expresión.</p>\n<p>Compara el antes y el después al 100 % y a tamaño completo.</p>\n</div>\n<div>\n<div class=\"acciones-actividad\"><button type=\"button\" class=\"btn-paso\" onclick=\"abrirDetalleActividad('retratoPropio')\">Ver paso a paso (Propio)</button> <a class=\"btn-drive\" href=\"https://drive.google.com/drive/folders/1x1mMlEF_y7UNII8H8-0Js2xG6-a-gdTV?usp=sharing\" target=\"_blank\" rel=\"noopener\">Abrir Drive (PSD + Evidencias)</a></div>\n<div class=\"paso-inline\" id=\"inline-retratoPropio\"></div>\n</div>\n</article>\n</div>\n</section>\n<!-- Sección 04: Entrega y Repositorio Completo de Google Drive -->\n<section class=\"seccion\">\n<h2>04. Prepara la entrega</h2>\n<div class=\"objetivo\" style=\"margin-bottom: 20px;\">\n<h3>Archivos requeridos</h3>\n<p><strong>Nueve archivos PSD editables:</strong> seis corresponden a las escenas de la primera parte, uno al fotomontaje y dos a los retratos. Las dos imágenes de jirafas se trabajan en un solo montaje.</p>\n<br />\n<p><strong>Evidencias:</strong> incluye el antes y después de cada ejercicio y el nombre de la herramienta principal utilizada. En Ciudad del Cabo incluye una miniatura de tu fotografía original. En los retratos muestra un acercamiento de la zona retocada.</p>\n</div>\n<!-- Directorio organizado en el orden exacto de las carpetas de Google Drive -->\n<div class=\"directorio-drive\">\n<h3>Repositorio de Archivos PSD y Evidencias (Google Drive)</h3>\n<p>Accede directamente a cada carpeta organizada con el archivo editable <strong>.PSD</strong> y sus respectivas evidencias del antes y después:</p>\n<div class=\"grid-evidencias\"><!-- 1. CIUDAD-DEL-CABO -->\n<div class=\"card-evidencia\">\n<div>\n<div class=\"card-evidencia-num\">Carpeta 01 • Fotomontaje</div>\n<div class=\"card-evidencia-titulo\">CIUDAD-DEL-CABO</div>\n<p class=\"card-evidencia-desc\">PSD editable, comparativa antes/después y miniatura de foto original.</p>\n</div>\n<div class=\"card-evidencia-links\"><a href=\"https://drive.google.com/drive/folders/1MZfsDlvtlWofcT0LSQuGcdlfGtsWaTWf?usp=sharing\" target=\"_blank\" rel=\"noopener\">Abrir carpeta Drive</a> <button type=\"button\" onclick=\"abrirDetalleActividad('ciudadCabo')\">Leer paso a paso</button></div>\n</div>\n<!-- 2. GLOBOS -->\n<div class=\"card-evidencia\">\n<div>\n<div class=\"card-evidencia-num\">Carpeta 02 • Escena</div>\n<div class=\"card-evidencia-titulo\">GLOBOS</div>\n<p class=\"card-evidencia-desc\">Eliminación, movimiento con detección de contenido y duplicación.</p>\n</div>\n<div class=\"card-evidencia-links\"><a href=\"https://drive.google.com/drive/folders/1GBiEr7E4Gy3KYNS-jjOzpR6L8aYwNXrO?usp=sharing\" target=\"_blank\" rel=\"noopener\">Abrir carpeta Drive</a> <button type=\"button\" onclick=\"abrirDetalleActividad('globos')\">Leer paso a paso</button></div>\n</div>\n<!-- 3. GRULLA -->\n<div class=\"card-evidencia\">\n<div>\n<div class=\"card-evidencia-num\">Carpeta 03 • Escena</div>\n<div class=\"card-evidencia-titulo\">GRULLA</div>\n<p class=\"card-evidencia-desc\">Duplicación de ave en rama e integración con máscara de hojas.</p>\n</div>\n<div class=\"card-evidencia-links\"><a href=\"https://drive.google.com/drive/folders/17IYhmEdr-XE9waR9FhQYC98P3-HnvXQU?usp=drive_link\" target=\"_blank\" rel=\"noopener\">Abrir carpeta Drive</a> <button type=\"button\" onclick=\"abrirDetalleActividad('grulla')\">Leer paso a paso</button></div>\n</div>\n<!-- 4. JIRAFA -->\n<div class=\"card-evidencia\">\n<div>\n<div class=\"card-evidencia-num\">Carpeta 04 • Escena doble</div>\n<div class=\"card-evidencia-titulo\">JIRAFA</div>\n<p class=\"card-evidencia-desc\">Montaje unificado de Jirafa y Jirafa 2 con reconstrucción de pastizal.</p>\n</div>\n<div class=\"card-evidencia-links\"><a href=\"https://drive.google.com/drive/folders/1sdyVH5lpuiHG87qQuS0AwSikCwQ5Ob-g?usp=sharing\" target=\"_blank\" rel=\"noopener\">Abrir carpeta Drive</a> <button type=\"button\" onclick=\"abrirDetalleActividad('jirafa')\">Leer paso a paso</button></div>\n</div>\n<!-- 5. PAYASOS -->\n<div class=\"card-evidencia\">\n<div>\n<div class=\"card-evidencia-num\">Carpeta 05 • Escena</div>\n<div class=\"card-evidencia-titulo\">PAYASOS</div>\n<p class=\"card-evidencia-desc\">Adición de dos peces payaso con escala de profundidad y aletas limpias.</p>\n</div>\n<div class=\"card-evidencia-links\"><a href=\"https://drive.google.com/drive/folders/1x4MtvE4sY-sXuiDN1cC3o8W7-R4PbSm3?usp=drive_link\" target=\"_blank\" rel=\"noopener\">Abrir carpeta Drive</a> <button type=\"button\" onclick=\"abrirDetalleActividad('payasos')\">Leer paso a paso</button></div>\n</div>\n<!-- 6. PECES -->\n<div class=\"card-evidencia\">\n<div>\n<div class=\"card-evidencia-num\">Carpeta 06 • Escena</div>\n<div class=\"card-evidencia-titulo\">PECES</div>\n<p class=\"card-evidencia-desc\">Retiro de pez pequeño conservando el degradado azul-verde del agua.</p>\n</div>\n<div class=\"card-evidencia-links\"><a href=\"https://drive.google.com/drive/folders/1ERBluZSSG4rt61y26ZlC8Vh4uMzoxZvg?usp=sharing\" target=\"_blank\" rel=\"noopener\">Abrir carpeta Drive</a> <button type=\"button\" onclick=\"abrirDetalleActividad('peces')\">Leer paso a paso</button></div>\n</div>\n<!-- 7. REBAÑO -->\n<div class=\"card-evidencia\">\n<div>\n<div class=\"card-evidencia-num\">Carpeta 07 • Escena</div>\n<div class=\"card-evidencia-titulo\">REBAÑO</div>\n<p class=\"card-evidencia-desc\">Retiro de oveja derecha, reconstrucción de césped y corrección de sombra.</p>\n</div>\n<div class=\"card-evidencia-links\"><a href=\"https://drive.google.com/drive/folders/189ogfZjzFS8BrpVDJ6NHD3NfRKlQ0Uh8?usp=sharing\" target=\"_blank\" rel=\"noopener\">Abrir carpeta Drive</a> <button type=\"button\" onclick=\"abrirDetalleActividad('rebano')\">Leer paso a paso</button></div>\n</div>\n<!-- 8. Retoca dos retratos -->\n<div class=\"card-evidencia\">\n<div>\n<div class=\"card-evidencia-num\">Carpeta 08 • Retoque (2 PSD)</div>\n<div class=\"card-evidencia-titulo\">Retoca dos retratos</div>\n<p class=\"card-evidencia-desc\">Retrato B/N de práctica y retrato propio con zoom al 100 % de zona retocada.</p>\n</div>\n<div class=\"card-evidencia-links\"><a href=\"https://drive.google.com/drive/folders/1x1mMlEF_y7UNII8H8-0Js2xG6-a-gdTV?usp=sharing\" target=\"_blank\" rel=\"noopener\">Abrir carpeta Drive</a> <button type=\"button\" onclick=\"abrirDetalleActividad('retratoPractica')\">Leer paso a paso</button></div>\n</div>\n</div>\n</div>\n</section>\n<!-- Sección 05 -->\n<section class=\"seccion\">\n<h2>05. Rúbrica de evaluación</h2>\n<div class=\"tabla-contenedor\">\n<table>\n<thead>\n<tr>\n<th>Criterio</th>\n<th>Puntaje</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Seis escenas editadas según las consignas, con fondos reconstruidos y copias integradas.</td>\n<td>6</td>\n</tr>\n<tr>\n<td>Uso verificable de las seis herramientas de corrección, clonación y edición según el contenido.</td>\n<td>4</td>\n</tr>\n<tr>\n<td>Fotomontaje propio en Ciudad del Cabo, con recorte, escala, luz y sombra coherentes.</td>\n<td>4</td>\n</tr>\n<tr>\n<td>Retoque del retrato entregado y del retrato propio, con textura y expresión conservadas.</td>\n<td>4</td>\n</tr>\n<tr>\n<td>Archivos editables organizados y comparaciones completas del antes y después.</td>\n<td>2</td>\n</tr>\n<tr class=\"total\">\n<td>TOTAL</td>\n<td>20 puntos</td>\n</tr>\n</tbody>\n</table>\n</div>\n</section>\n</main><footer>\n<h3>Taller de Photoshop</h3>\n<p>Asignatura: Diseño Gráfico | Calificación: 20 puntos</p>\n<p>Universidad Central del Ecuador</p>\n</footer><!-- Modal interactivo para visualizar el Paso a Paso de cada actividad -->\n<div class=\"modal-overlay\" id=\"modalActividad\" onclick=\"cerrarModalSiFuera(event)\">\n<div class=\"modal-caja\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"modalTitulo\">\n<div class=\"modal-header\">\n<div class=\"modal-header-info\"><span id=\"modalEtiqueta\">CARPETA DE EVIDENCIAS</span>\n<h3 id=\"modalTitulo\">Título de la actividad</h3>\n</div>\n<button type=\"button\" class=\"modal-cerrar\" onclick=\"cerrarModal()\" aria-label=\"Cerrar ventana\">×</button></div>\n<div class=\"modal-body\">\n<div class=\"modal-herramientas\"><strong>Herramientas principales:</strong> <span id=\"modalHerramientas\"></span></div>\n<h4>Procedimiento paso a paso realizado en Adobe Photoshop</h4>\n<ol class=\"modal-pasos\" id=\"modalListaPasos\"></ol>\n<div class=\"modal-evidencia-box\"><strong>Contenido alojado en Google Drive:</strong>\n<p id=\"modalNotaEvidencia\" style=\"margin-top: 5px;\"></p>\n</div>\n</div>\n<div class=\"modal-footer\"><a id=\"modalEnlaceDrive\" class=\"modal-btn-drive\" href=\"#\" target=\"_blank\" rel=\"noopener\"> Abrir archivo PSD y evidencias en Google Drive </a> <button type=\"button\" class=\"modal-btn-secundario\" onclick=\"cerrarModal()\">Cerrar</button></div>\n</div>\n</div>\n<script>\n    // Base de datos con la redacción paso a paso de cada ejercicio y su ruta exacta de Google Drive\n    const actividadesPhotoshop = {\n      rebano: {\n        carpeta: \"Carpeta 07 • REBAÑO\",\n        titulo: \"01. Rebaño — Eliminación de elemento y reconstrucción de césped\",\n        herramientas: \"Rellenar según el contenido (Content-Aware Fill) y Tampón de clonar (S).\",\n        driveUrl: \"https://drive.google.com/drive/folders/189ogfZjzFS8BrpVDJ6NHD3NfRKlQ0Uh8?usp=sharing\",\n        evidencia: \"Archivo editable Rebano.psd con capas organizadas (Fondo original, Relleno según contenido, Clonación de textura y sombra) + captura comparativa Antes y Después.\",\n        pasos: [\n          \"<strong>Preparación no destructiva:</strong> Abre <em>Rebaño.jpg</em>, duplica la capa <em>Fondo</em> (Ctrl/Cmd + J) y nómbrala <em>Edición Rebaño</em> para conservar intacta la imagen original.\",\n          \"<strong>Selección de la oveja y su sombra:</strong> Con la herramienta <em>Lazo (L)</em>, rodea la oveja situada a la derecha incluyendo completamente su sombra proyectada sobre el pasto, dejando un margen suave de 5 a 10 px.\",\n          \"<strong>Relleno según el contenido:</strong> Ve a <em>Edición &gt; Rellenar según el contenido</em>, ajusta el área de muestreo verde exclusivamente sobre zonas limpias de césped cercano (excluyendo otras ovejas) y aplica el resultado en una capa nueva.\",\n          \"<strong>Perfeccionamiento de textura y sombra:</strong> Selecciona el <em>Tampón de clonar (S)</em> con un pincel difuso (opacidad 60–80 %, flujo 70 %) y muestrea briznas de césped adyacentes (Alt + clic) para eliminar repeticiones y nivelar la luminosidad donde estaba la sombra.\",\n          \"<strong>Verificación y guardado:</strong> Activa y desactiva la visibilidad de las capas superiores para comprobar la continuidad del verde y guarda el archivo en formato <strong>.PSD</strong>.\"\n        ]\n      },\n      peces: {\n        carpeta: \"Carpeta 06 • PECES\",\n        titulo: \"02. Peces de coral — Retiro de pez y continuidad del degradado acuático\",\n        herramientas: \"Herramienta Parche (J) y Rellenar según el contenido.\",\n        driveUrl: \"https://drive.google.com/drive/folders/1ERBluZSSG4rt61y26ZlC8Vh4uMzoxZvg?usp=sharing\",\n        evidencia: \"Archivo editable Peces_coral.psd con capas de corrección identificadas + evidencia visual del Antes y Después mostrando la transición uniforme del agua.\",\n        pasos: [\n          \"<strong>Duplicación de capa base:</strong> Abre <em>Peces coral.jpg</em> y crea una capa duplicada de trabajo (<em>Corrección Agua</em>) manteniendo bloqueada la capa original.\",\n          \"<strong>Ubicación y selección del pez objetivo:</strong> Localiza un pez pequeño rodeado de agua abierta (lejos de bordes complejos de coral) y rodéalo con la herramienta <em>Lazo (L)</em> o <em>Parche (J)</em>.\",\n          \"<strong>Reconstrucción respetando el degradado:</strong> Arrastra la selección con el <em>Parche</em> en modo <em>Origen</em> hacia una franja de agua que tenga exactamente la misma transición tonal de azul a verde, o aplica <em>Rellenar según el contenido</em> con adaptación de color activada.\",\n          \"<strong>Suavizado tonal:</strong> Si queda alguna marca sutil en el degradado del agua, utiliza el <em>Pincel corrector (J)</em> con dureza 0 % para unificar el grano y la luminosidad.\",\n          \"<strong>Control de calidad y PSD:</strong> Revisa al 100 % que no existan cortes bruscos en el agua y guarda el archivo editable <strong>.PSD</strong>.\"\n        ]\n      },\n      payasos: {\n        carpeta: \"Carpeta 05 • PAYASOS\",\n        titulo: \"03. Peces payaso — Duplicación, perspectiva y contorno de aletas\",\n        herramientas: \"Selección rápida / Pluma, Máscara de capa y Transformación libre (Ctrl/Cmd + T).\",\n        driveUrl: \"https://drive.google.com/drive/folders/1x4MtvE4sY-sXuiDN1cC3o8W7-R4PbSm3?usp=drive_link\",\n        evidencia: \"Archivo editable Peces_payasos.psd con dos capas independientes de peces duplicados y sus máscaras + comparativa Antes y Después.\",\n        pasos: [\n          \"<strong>Selección precisa de los peces fuente:</strong> Abre <em>Peces payasos.jpg</em> y selecciona dos peces existentes usando <em>Selección de objetos</em> o <em>Pluma (P)</em>, refinando el borde translúcido de las aletas desde <em>Seleccionar y aplicar máscara</em>.\",\n          \"<strong>Creación de capas con máscara:</strong> Duplica cada pez seleccionado en su propia capa (<em>Pez Payaso Copia 1</em> y <em>Pez Payaso Copia 2</em>) y añade una <em>Máscara de capa</em> para depurar cualquier halo del fondo original.\",\n          \"<strong>Escala y sensación de profundidad:</strong> Activa <em>Transformación libre (Ctrl/Cmd + T)</em> en el segundo pez, reduce su tamaño proporcionalmente y ubícalo en un plano más profundo de la composición (puedes voltearlo horizontalmente para variar su dirección).\",\n          \"<strong>Integración cromática y enfoque:</strong> Aplica un ligero ajuste de <em>Curvas</em> o <em>Tono/Saturación</em> con máscara de recorte al pez más lejano y un suave <em>Desenfoque gaussiano</em> (0.5 px) para simular la distancia bajo el agua.\",\n          \"<strong>Guardado final:</strong> Organiza las capas en un grupo llamado <em>Peces añadidos</em> y guarda el <strong>.PSD</strong>.\"\n        ]\n      },\n      globos: {\n        carpeta: \"Carpeta 02 • GLOBOS\",\n        titulo: \"04. Globos aerostáticos — Eliminar, mover y duplicar en cielo\",\n        herramientas: \"Rellenar según el contenido, Movimiento con detección de contenido (J) y duplicación de capas.\",\n        driveUrl: \"https://drive.google.com/drive/folders/1GBiEr7E4Gy3KYNS-jjOzpR6L8aYwNXrO?usp=sharing\",\n        evidencia: \"Archivo editable Globos_aerostaticos.psd con capas separadas por cada operación + imagen comparativa Antes y Después.\",\n        pasos: [\n          \"<strong>Capa base de seguridad:</strong> Abre <em>Globos aerostáticos.jpg</em> y duplica la capa original antes de realizar modificaciones.\",\n          \"<strong>1) Eliminar un globo aislado:</strong> Selecciona un globo pequeño y aislado con <em>Lazo (L)</em>, aplica <em>Edición &gt; Rellenar según el contenido</em> y verifica que el gradiente azul del cielo quede limpio sin manchas.\",\n          \"<strong>2) Mover otro globo a un espacio libre:</strong> Selecciona la herramienta <em>Movimiento con detección de contenido (J)</em> en modo <em>Mover</em>, rodea un segundo globo y arrástralo hacia un área despejada del cielo; confirma con Enter para que Photoshop rellene automáticamente su posición anterior.\",\n          \"<strong>3) Duplicar un tercer globo:</strong> Selecciona un tercer globo con <em>Selección rápida (W)</em>, cópialo a una capa nueva (Ctrl/Cmd + J), ajusta su escala con <em>Transformación libre</em> y refina sus bordes con una máscara de capa suave.\",\n          \"<strong>Revisión del cielo y guardado:</strong> Inspecciona las tres zonas intervenidas para asegurar la uniformidad del cielo y guarda en formato <strong>.PSD</strong>.\"\n        ]\n      },\n      jirafa: {\n        carpeta: \"Carpeta 04 • JIRAFA\",\n        titulo: \"05. Jirafa y Jirafa 2 — Reconstrucción de pastizal y composición doble\",\n        herramientas: \"Rellenar según el contenido, Tampón de clonar, Máscara de capa y Transformación libre.\",\n        driveUrl: \"https://drive.google.com/drive/folders/1sdyVH5lpuiHG87qQuS0AwSikCwQ5Ob-g?usp=sharing\",\n        evidencia: \"Un único archivo editable Jirafa_montaje.psd que integra ambas imágenes con capas organizadas + evidencia Antes y Después.\",\n        pasos: [\n          \"<strong>Eliminación en Jirafa 2:</strong> Abre <em>Jirafa 2.jpg</em> como documento principal. Duplica el fondo, rodea la jirafa original y aplica <em>Rellenar según el contenido</em>.\",\n          \"<strong>Recuperación del pastizal:</strong> Usa el <em>Tampón de clonar (S)</em> con pinceles de textura orgánica para reconstruir las líneas del horizonte, arbustos y pastizal donde estaba la jirafa.\",\n          \"<strong>Recorte desde Jirafa.jpg:</strong> Abre <em>Jirafa.jpg</em>, selecciona la jirafa con <em>Seleccionar sujeto</em>, perfecciona los bordes de las orejas, cuernos y patas en <em>Seleccionar y aplicar máscara</em> y llévala al lienzo de <em>Jirafa 2</em>.\",\n          \"<strong>Duplicación y escala:</strong> Ubica la primera jirafa recortada sobre el terreno, duplica su capa (Ctrl/Cmd + J) y aplica <em>Transformación libre</em> para crear una segunda jirafa más pequeña en segundo plano.\",\n          \"<strong>Integración de patas y sombras:</strong> Enmascara suavemente la base de las patas con un pincel de hierba para que queden ocultas entre el pastizal, añade sombras proyectadas acordes a la luz solar y guarda el montaje único en <strong>.PSD</strong>.\"\n        ]\n      },\n      grulla: {\n        carpeta: \"Carpeta 03 • GRULLA\",\n        titulo: \"06. Grulla — Duplicación sobre rama e integración con follaje\",\n        herramientas: \"Selección, Máscara de capa y Transformación libre (Ctrl/Cmd + T).\",\n        driveUrl: \"https://drive.google.com/drive/folders/17IYhmEdr-XE9waR9FhQYC98P3-HnvXQU?usp=drive_link\",\n        evidencia: \"Archivo editable Grulla.psd con capa duplicada, máscara de integración en hojas y ajustes de luz + comparativa Antes y Después.\",\n        pasos: [\n          \"<strong>Selección del ave:</strong> Abre <em>Grulla.jpg</em> y selecciona la grulla con <em>Seleccionar sujeto</em> o <em>Pluma (P)</em>, cuidando el contorno del pico, cuello y plumaje.\",\n          \"<strong>Duplicación y reubicación en la rama:</strong> Copia la selección a una nueva capa (<em>Grulla Copia</em>) y muévela hacia otro tramo libre de la rama.\",\n          \"<strong>Ajuste de escala y postura:</strong> Usa <em>Transformación libre (Ctrl/Cmd + T)</em> para variar ligeramente su tamaño y ángulo de apoyo de modo que pose naturalmente sobre la rama.\",\n          \"<strong>Ocultamiento parcial detrás de las hojas:</strong> Añade una <em>Máscara de capa</em> a <em>Grulla Copia</em> y, con un pincel negro de borde definido (opacidad 100 %), pinta sobre las patas y la base del cuerpo donde pasan hojas por delante para lograr profundidad real.\",\n          \"<strong>Sombra de contacto y guardado:</strong> Crea una capa debajo de la grulla duplicada en modo <em>Multiplicar</em> para proyectar una sombra sutil sobre la rama y guarda el <strong>.PSD</strong>.\"\n        ]\n      },\n      ciudadCabo: {\n        carpeta: \"Carpeta 01 • CIUDAD-DEL-CABO\",\n        titulo: \"07. Aparece en Ciudad del Cabo — Fotomontaje personal en paisaje\",\n        herramientas: \"Rellenar según el contenido, Tampón de clonar, Máscara de capa, Curvas/Equilibrio de color y Sombras.\",\n        driveUrl: \"https://drive.google.com/drive/folders/1MZfsDlvtlWofcT0LSQuGcdlfGtsWaTWf?usp=sharing\",\n        evidencia: \"Archivo editable Ciudad_del_Cabo.psd + comparativa Antes y Después + miniatura de la fotografía original de cuerpo entero.\",\n        pasos: [\n          \"<strong>Toma fotográfica previa:</strong> Captura una fotografía propia de cuerpo entero con los pies completamente visibles y dirección de luz lateral/natural coherente con la escena costera.\",\n          \"<strong>Retiro de la persona original:</strong> En <em>Ciudad del Cabo.jpg</em>, duplica la capa base y elimina a la persona original mediante <em>Rellenar según el contenido</em> y <em>Tampón de clonar</em>, reconstruyendo con precisión la línea del horizonte, la espuma de las olas y la textura de las rocas.\",\n          \"<strong>Recorte e inserción del sujeto:</strong> Recorta tu figura de cuerpo entero utilizando <em>Seleccionar sujeto</em> + <em>Máscara de capa</em> (evitando borrar píxeles) y colócala de pie sobre una de las rocas manteniendo una escala humana realista respecto al entorno.\",\n          \"<strong>Igualación de luz y color:</strong> Crea capas de ajuste de <em>Curvas</em> y <em>Equilibrio de color</em> enlazadas como <em>Máscara de recorte</em> (Alt + clic) sobre tu figura para igualar el contraste, la temperatura cálida/fría y la atmósfera del paisaje.\",\n          \"<strong>Sombra de contacto y proyectada:</strong> Crea una capa debajo de tu figura en modo <em>Multiplicar</em> (opacidad 45–65 %), pinta una sombra densa justo bajo las suelas sobre la roca y una sombra más difusa siguiendo la dirección de luz de las rocas cercanas. Guarda el <strong>.PSD</strong>.\"\n        ]\n      },\n      retratoPractica: {\n        carpeta: \"Carpeta 08 • Retoca dos retratos\",\n        titulo: \"08A. Retrato de práctica (B/N) — Limpieza y suavizado conservando textura\",\n        herramientas: \"Pincel corrector puntual (J), Pincel corrector (J) y control de opacidad de capa.\",\n        driveUrl: \"https://drive.google.com/drive/folders/1x1mMlEF_y7UNII8H8-0Js2xG6-a-gdTV?usp=sharing\",\n        evidencia: \"Archivo editable Retrato_practica.psd + comparativa Antes y Después con acercamiento (zoom 100 %) de las zonas retocadas.\",\n        pasos: [\n          \"<strong>Flujo no destructivo en capas vacías:</strong> Abre <em>Retrato.jpg</em> (fotografía en blanco y negro) y crea dos capas vacías encima: <em>1. Corrección manchas</em> y <em>2. Suavizado líneas</em>.\",\n          \"<strong>Eliminación de imperfecciones puntuales:</strong> Selecciona el <em>Pincel corrector puntual (J)</em> con la opción <em>Muestrear todas las capas</em> activada y elimina manchas, granos y marcas temporales en rostro y cuello.\",\n          \"<strong>Suavizado natural de líneas de expresión:</strong> En la capa <em>2. Suavizado líneas</em>, utiliza el <em>Pincel corrector (J)</em> (muestreando <em>Actual e inferior</em>) para atenuar las arrugas más marcadas alrededor de los ojos y en la frente.\",\n          \"<strong>Control de opacidad y textura:</strong> Reduce la opacidad de la capa <em>2. Suavizado líneas</em> entre el 40 % y 60 % para conservar intactos los poros de la piel, las líneas naturales y la expresividad de la sonrisa.\",\n          \"<strong>Inspección y guardado:</strong> Compara el antes y el después al 100 % y guarda el archivo editable <strong>.PSD</strong>.\"\n        ]\n      },\n      retratoPropio: {\n        carpeta: \"Carpeta 08 • Retoca dos retratos\",\n        titulo: \"08B. Retrato propio — Retoque localizado y ajuste tonal\",\n        herramientas: \"Pincel corrector puntual (J), Pincel corrector (J), Curvas / Niveles y Máscara de capa.\",\n        driveUrl: \"https://drive.google.com/drive/folders/1x1mMlEF_y7UNII8H8-0Js2xG6-a-gdTV?usp=sharing\",\n        evidencia: \"Archivo editable Retrato_propio.psd + evidencia comparativa Antes y Después a tamaño completo y con zoom al 100 %.\",\n        pasos: [\n          \"<strong>Captura y apertura:</strong> Abre tu fotografía de retrato tomada con iluminación suave y duplica la capa base para preservar el original.\",\n          \"<strong>Retoque localizado de piel y brillos:</strong> Sobre una capa nueva vacía, utiliza el <em>Pincel corrector puntual (J)</em> y el <em>Pincel corrector (J)</em> para corregir imperfecciones temporales, cabellos sueltos que distraigan y reducir brillos excesivos en frente o pómulos sin alisar artificialmente la piel.\",\n          \"<strong>Ajuste de luminosidad y contraste:</strong> Añade una capa de ajuste de <em>Curvas</em> o <em>Niveles</em> para equilibrar las luces altas, dar profundidad a las sombras y resaltar la mirada y expresión facial.\",\n          \"<strong>Verificación comparativa al 100 %:</strong> Alterna la visibilidad de todas las capas de retoque revisando el rostro tanto a pantalla completa como al 100 % de zoom para garantizar naturalidad.\",\n          \"<strong>Guardado final:</strong> Guarda el documento editable en formato <strong>.PSD</strong> dentro de la carpeta <em>Retoca dos retratos</em>.\"\n        ]\n      }\n    };\n\n    // Construye el HTML interno de la lista de pasos\n    function generarHtmlPasos(actividad) {\n      return actividad.pasos.map(paso => `<li>${paso}</li>`).join(\"\");\n    }\n\n    // Abre el modal interactivo con el detalle paso a paso y enlace de Drive\n    function abrirDetalleActividad(clave) {\n      const act = actividadesPhotoshop[clave];\n      if (!act) return;\n\n      document.getElementById(\"modalEtiqueta\").textContent = act.carpeta;\n      document.getElementById(\"modalTitulo\").textContent = act.titulo;\n      document.getElementById(\"modalHerramientas\").textContent = act.herramientas;\n      document.getElementById(\"modalListaPasos\").innerHTML = generarHtmlPasos(act);\n      document.getElementById(\"modalNotaEvidencia\").textContent = act.evidencia;\n      document.getElementById(\"modalEnlaceDrive\").href = act.driveUrl;\n\n      const modal = document.getElementById(\"modalActividad\");\n      modal.classList.add(\"abierto\");\n      document.body.style.overflow = \"hidden\";\n    }\n\n    // Cierra el modal\n    function cerrarModal() {\n      const modal = document.getElementById(\"modalActividad\");\n      modal.classList.remove(\"abierto\");\n      document.body.style.overflow = \"\";\n    }\n\n    // Cierra el modal al hacer clic fuera de la caja\n    function cerrarModalSiFuera(event) {\n      if (event.target.id === \"modalActividad\") {\n        cerrarModal();\n      }\n    }\n\n    // Permite cerrar con la tecla Escape\n    document.addEventListener(\"keydown\", function (e) {\n      if (e.key === \"Escape\") {\n        cerrarModal();\n      }\n    });\n\n    // Alterna la vista expandida de todos los pasos a paso directamente en la página\n    let todosExpandidos = false;\n    function alternarTodosLosPasos() {\n      todosExpandidos = !todosExpandidos;\n      const boton = document.getElementById(\"btnToggleAll\");\n\n      Object.keys(actividadesPhotoshop).forEach(clave => {\n        const contenedorInline = document.getElementById(\"inline-\" + clave);\n        if (!contenedorInline) return;\n\n        if (todosExpandidos) {\n          const act = actividadesPhotoshop[clave];\n          contenedorInline.innerHTML = `\n            <h4>Paso a paso realizado en Photoshop</h4>\n            <ol>${generarHtmlPasos(act)}</ol>\n          `;\n          contenedorInline.classList.add(\"activo\");\n        } else {\n          contenedorInline.classList.remove(\"activo\");\n        }\n      });\n\n      boton.textContent = todosExpandidos\n        ? \"Ocultar pasos a paso expandidos\"\n        : \"Expandir todos los pasos a paso\";\n    }\n  </script>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
